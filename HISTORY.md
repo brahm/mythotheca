@@ -14,6 +14,8 @@ on top.
 
 ## Changes since 0.0.0 (unreleased)
 
+* Changed: The README now says what Mythotheca is for, where the project
+  stands, its principles and how the Core relates to the Narrator. #3
 * Added: The goals, the first 25 decisions, the plan of the Discovery
   (eight fronts of research that end in the choice of an MVP), the rules
   of research and the boundary with the commercial Narrator project. #2
