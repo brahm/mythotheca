@@ -1,6 +1,6 @@
 # Mythotheca
 
-Mythotheca is uma plataforma livre, de código aberto e federada para criação, publicação, compartilhamento e gerenciamento de RPGs de mesa (TTRPG).
+Mythotheca is a free, open-source and federated platform for creating, publishing, sharing and managing tabletop role-playing games (TTRPG).
 
 ## Status
 

@@ -2,6 +2,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 key	value	source
 baseline_date	2026-12-08	docs/roadmap.md, the day the plan was written
-days_low	10	docs/roadmap.md
-days_likely	12	docs/roadmap.md
-days_high	18	docs/roadmap.md
+days_low	18	docs/roadmap.md
+days_likely	21	docs/roadmap.md
+days_high	25	docs/roadmap.md

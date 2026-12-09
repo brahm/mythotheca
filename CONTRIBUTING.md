@@ -1,13 +1,16 @@
 # Contributing to Mythotheca
 
-Thank you for looking. Read [docs/README.md](docs/README.md) first: it
+Thank you for looking. During the Discovery no outside contribution is
+accepted, until the project chooses between a DCO and a CLA (D-021 of
+[docs/decisions.md](docs/decisions.md)); issues and comments are welcome.
+Read [docs/README.md](docs/README.md) first: it
 points to the goals, the architecture and the roadmap. Coding agents follow
 the same rules, stated for them in [AGENTS.md](AGENTS.md).
 
 ## Build and test
 
 ```sh
-# How to build and run the project: fill in.
+# Nothing to build yet: the project is in its Discovery (docs/roadmap.md).
 scripts/check-all.sh          # every check the CI runs
 ```
 

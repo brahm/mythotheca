@@ -5,7 +5,7 @@ It is the list the work is planned from, the list the tests cite, and the
 source of the dashboard.
 
 Each file of this directory is one **track** (an app, a module, a
-component): `main.tsv` to start with. Add a track by adding a file and
+component): `discovery.tsv` to start with. Add a track by adding a file and
 naming it in `docs/dashboard/config.toml`.
 
 | Column | Meaning |

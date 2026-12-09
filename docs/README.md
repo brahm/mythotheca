@@ -15,6 +15,7 @@ person.
 | [review.md](review.md) | How a change and the whole repository are reviewed, and how findings are written |
 | [security](security/README.md) | How security is reviewed and audited, what a finding blocks, and the register of audits and findings |
 | [specs](specs/README.md) | What an item must do when no reference says it, and the questions that are usually left out |
+| [research](research/README.md) | The pages of the Discovery, one per front, and the rules every research page follows |
 | [inventory](inventory/README.md) | Every item of the target, with its scope, status and phase |
 | [backlog](backlog/README.md) | What was left undone, why, and when it comes back |
 | [project-log.md](project-log.md) | The story of the project: each decision, why it was taken and what followed |

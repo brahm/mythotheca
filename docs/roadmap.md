@@ -1,7 +1,7 @@
 # Roadmap
 
 The implementation plan for the target of [goals.md](goals.md), written on
-YYYY-MM-DD. The `phase` column of the [inventory](inventory/README.md)
+2026-12-08. The `phase` column of the [inventory](inventory/README.md)
 gives every item its phase.
 
 ## How a phase runs
@@ -31,17 +31,26 @@ and the estimate in days (or text, such as "In progress").
 
 | Phase | What it delivers | Inventory rows | Estimate (days) |
 | --- | --- | --- | --- |
-| **P0** Planning | Goals, decisions, inventory, architecture, this roadmap | - | 2 |
-| **P1** First release | ... | 3 | 5 |
-| **P2** Second release | ... | 2 | 5 |
-| **P3** Security audit | A standard security audit of the whole repository before the first public release, and its critical and high findings fixed | - | 1 |
+| **P0** Planning | Goals, decisions, inventory, verification, this roadmap, and the checks passing on the empty project | - | 1 |
+| **P1** Discovery | The fronts R-001 to R-008 and the recommendation of an MVP | 8 | 17 |
+| **P2** Definition of the MVP | After the owner's choice: the target of the MVP, the architecture with its boundaries, the inventory of the MVP, the build phases and their estimate | - | 3 |
 
-**Estimate: about N working days**, between LOW and HIGH. It is an
-estimate, not a commitment, and each phase corrects it when it ends.
+**Estimate: about 21 working days**, between 18 and 25. It is a first
+guess, with no history of this project to calibrate it, and each phase
+corrects it when it ends. The experiments of R-003 and R-004 are not
+counted: each comes with its own estimate when it is proposed (D-007).
+The interviews of R-002 depend on the owner's calendar and may stretch
+the dates without changing the effort (D-018).
+
+R-001 to R-007 run in parallel; R-008 depends on all of them. The owner
+reviews each front when it ends (D-019). The build phases are written in
+P2, after the choice of the MVP.
 
 A phase whose name begins with `Security audit` is a milestone that the
 plan judged critical for security; it runs the standard audit of
-[security](security/README.md) and closes only with it recorded.
+[security](security/README.md) and closes only with it recorded. One runs
+before the first public instance with real users, and enters this table
+in P2 (D-022).
 
 ## Out of scope, kept on record
 

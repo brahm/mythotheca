@@ -1,7 +1,6 @@
 # SPDX-FileCopyrightText: 2026 Mythotheca contributors
 # SPDX-License-Identifier: AGPL-3.0-or-later
 phase	status	started	ended	track
-P0	in-progress	2026-12-08	-	-
+P0	done	2026-12-08	2026-12-08	-
 P1	not-started	-	-	-
 P2	not-started	-	-	-
-P3	not-started	-	-	-

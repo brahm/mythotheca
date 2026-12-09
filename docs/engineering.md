@@ -128,8 +128,6 @@ added under [The technology of this project](#the-technology-of-this-project).
 
 ## The interface
 
-Delete this section if the project has none.
-
 - Everything works from the keyboard and is named for a screen reader.
   Colour is never the only signal, and the text keeps its contrast.
 - Every view has its empty, loading and failure states.
@@ -164,6 +162,16 @@ not instead of it.
 
 ## The technology of this project
 
-Filled in when the project starts: the language and its version, the
-formatter and linter with their commands, the test runner, the layout of
-the source tree, and the idioms the code follows.
+No technology of the product is chosen yet: it is decided in phase P2
+(D-025). Until then the repository holds:
+
+- **Pages** in Markdown under `docs`, written by
+  [writing-style.md](writing-style.md), and **registers** in TSV.
+- **Research pages** under `docs/research`, by
+  [the rules of research](research/README.md).
+- **The scripts of the project kit** in Python 3, standard library only,
+  under `scripts`.
+
+The only check command is `scripts/check-all.sh`. The formatter, the
+linter, the test runner, the layout of the source tree and the idioms of
+the code are added here in the change that brings the first code.
