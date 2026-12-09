@@ -12,4 +12,4 @@ show_cost = true                             # what the agent's tokens would cos
 
 # One file of docs/inventory per track: file stem = label on the page.
 [tracks]
-main = "Main"
+discovery = "Discovery"

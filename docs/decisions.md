@@ -18,9 +18,31 @@ it. Rule 3 of [AGENTS.md](../AGENTS.md) draws the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
-| D-003 | YYYY-MM-DD | Example: what has no meaning on this platform is marked N/A ... | Current |
-| D-002 | YYYY-MM-DD | Example: out-of-scope items keep their row and their reason ... | Current |
-| D-001 | YYYY-MM-DD | The target is ... | Current |
+| D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current (assumed, not contested) |
+| D-024 | 2026-12-08 | The eleven principles of goals.md hold for every phase; changing one is the owner's decision | Current |
+| D-023 | 2026-12-08 | The code is written at ponytail level full | Current (assumed, not contested) |
+| D-022 | 2026-12-08 | A phase `Security audit` runs before the first public instance with real users; it enters the roadmap in P2 | Current (assumed, not contested) |
+| D-021 | 2026-12-08 | No outside contribution is accepted during the Discovery, until DCO or CLA is decided in R-006 | Current |
+| D-020 | 2026-12-08 | The copyright holder in the headers stays "Mythotheca contributors" until R-006; the founder is credited in AUTHORS.md | Current |
+| D-019 | 2026-12-08 | The owner reviews once per finished front, with no fixed deadline | Current |
+| D-018 | 2026-12-08 | Interviews: the owner names the people and conducts the talks; the agent prepares the script and writes the synthesis from the notes | Current |
+| D-017 | 2026-12-08 | Auxiliary licences are candidates to validate in R-006 (SDK Apache-2.0, federation specification CC0-1.0, documentation CC-BY-SA-4.0); until then the documentation follows the default of the repository | Current |
+| D-016 | 2026-12-08 | The Discovery follows the project kit: each record in the kit's place, the repository in English, reports to the owner and the dashboard in Brazilian Portuguese | Current |
+| D-015 | 2026-12-08 | The research on Trapdoor Technologies delivers one document of lessons, with no visual archive and no reconstruction of screens | Current |
+| D-014 | 2026-12-08 | Material of third parties (screenshots, videos, archived pages) never enters this repository, which keeps links, descriptions and dates; the material stays in a local folder of the owner, outside Git | Current |
+| D-013 | 2026-12-08 | Rules start as structured content with schemas; automation of rules is optional, per system, after the MVP | Current |
+| D-012 | 2026-12-08 | The reference systems that test the content model are SRD 5.1 (CC BY 4.0) and one content under the ORC licence; R-006 checks the licences | Current |
+| D-011 | 2026-12-08 | Federation is the step after the single-instance MVP, proven with two independent instances; at first it federates only metadata and open content | Current |
+| D-010 | 2026-12-08 | MVP hypothesis: a library of structured content plus preparing and running an adventure, on one instance, with export in an open format; the final choice is the owner's at the end of the Discovery | Current |
+| D-009 | 2026-12-08 | The first user is the game master who prepares and runs an adventure of a system with an open SRD | Current |
+| D-008 | 2026-12-08 | The virtual tabletop (maps, tokens, fog of war) is out of the MVP and kept on record | Current |
+| D-007 | 2026-12-08 | The Discovery produces no production code; each technical experiment is proposed with its estimate, built only on the owner's yes, and kept out of `main` | Current |
+| D-006 | 2026-12-08 | No essential API of the Core is reserved to official products | Current |
+| D-005 | 2026-12-08 | The Narrator is a separate project; the Core holds no AI, no billing and no commercial code | Current |
+| D-004 | 2026-12-08 | The code of the Core is AGPL-3.0-or-later | Current |
+| D-003 | 2026-12-08 | What has no meaning on this platform is marked N/A, unless the platform has an equivalent | Current |
+| D-002 | 2026-12-08 | Out-of-scope items keep their row and their reason, and the architecture must not rule them out | Current |
+| D-001 | 2026-12-08 | The target of the first phases is the Discovery: five questions answered with opened sources, and MVP options compared with one recommended, as the owner's brief of 2026-12-08 says | Current |
 
 ## Replaced
 

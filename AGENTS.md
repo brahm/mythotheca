@@ -1,23 +1,12 @@
 # Instructions for coding agents
 
-You are working on Mythotheca, uma plataforma livre, de código aberto e federada para criação, publicação, compartilhamento e gerenciamento de RPGs de mesa (TTRPG). Brahm owns
+You are working on Mythotheca, a free, open-source and federated platform for creating, publishing, sharing and managing tabletop role-playing games (TTRPG). Brahm owns
 the project: they decide, supervise and approve; you plan, write the code,
 the tests and the documentation. Read these rules before changing anything.
 They are short on purpose and point to the full pages in [docs](docs/README.md).
 
 This file is the single source of the rules. `CLAUDE.md` and the files of
 other agents only point here.
-
-<!-- kit:not-started begin -->
-## This project has not been started
-
-This repository was just made from the template. Before any other work,
-and without waiting to be asked, follow
-[the start-project skill](.claude/skills/start-project/SKILL.md), taking
-what the owner wrote as the brief. It fills the placeholders, plans the
-project, fits the rules, the skills and the checks to it, and deletes this
-section.
-<!-- kit:not-started end -->
 
 ## How the work is run
 
@@ -153,7 +142,10 @@ owner's choice of level for the project is a decision.
     recorded.
 15. **Third-party material.** Do not copy code, assets, skills or
     definitions whose licence does not allow it. Every file has an SPDX
-    header or is covered by `REUSE.toml`.
+    header or is covered by `REUSE.toml`. Research follows
+    [docs/research/README.md](docs/research/README.md): only a source you
+    opened and read counts, and no screenshot, video or archived page of
+    a third party enters the repository.
 16. **Work lean, on the task.** Tokens and the owner's attention are part
     of the cost. Open a page of `docs` only when the task touches it,
     search the TSV files with `grep` instead of reading them whole, send a

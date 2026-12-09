@@ -4,8 +4,7 @@
 
 # Runs every check of the CI on the working tree, in the same order, and
 # stops at the first that fails. Run it once before opening or updating a
-# pull request. Add the checks of your language (format, lint, tests,
-# documentation with warnings as errors) where the comment says.
+# pull request.
 
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -14,11 +13,9 @@ step() {
     printf '\n==> %s\n' "$1"
 }
 
-# --- The checks of the project's language go here, for example:
-# step 'Formatting';    cargo fmt --all --check
-# step 'Lint';          cargo clippy --all-targets -- --deny warnings
-# step 'Tests';         cargo test
-# step 'Documentation'; RUSTDOCFLAGS='--deny warnings' cargo doc --no-deps
+# No technology of the product is chosen yet (D-025 of docs/decisions.md).
+# The change that brings the first code adds its checks here (format, lint,
+# tests, documentation with warnings as errors), before the registers.
 
 step 'Backlog register'
 python3 scripts/check-backlog.py

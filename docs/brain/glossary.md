@@ -9,8 +9,26 @@ Updated: 2026-12-08
 
 | Word | Meaning here | Not to be confused with |
 | --- | --- | --- |
-| Owner | The person who decides, supervises and approves the work | A contributor, who proposes |
+| Owner | The person who decides, supervises and approves the work: the founder | A contributor, who proposes |
+| Core | This repository: the community product, AGPL-3.0-or-later | The Narrator |
+| Narrator | The separate commercial assistant with AI ([note](narrator-boundary.md)) | A game master |
+| Game master | The person who prepares and runs the game; the first user (D-009) | The Narrator |
+| Instance | One installation of Mythotheca, autonomous in users, content and policies | A campaign instance |
+| Federation | Instances that find and exchange content with no central authority | Sync between devices of one user |
+| Discovery | Phase P1: the research that ends in the choice of an MVP | Discovery of content between instances |
+| Front | One row of the Discovery, R-001 to R-008 | A phase |
+| SRD | System Reference Document: the rules text a publisher releases under an open licence | A whole rulebook |
+| Reference system | A rules system with open content used to test the content model (D-012) | A reference of verification in general |
+| Original | A content as its author published it | A version, a variant |
+| Version | A later state of the same content by its author | A variant |
+| Variant | A content derived from an original by someone: an adaptation, a translation | A version |
+| Campaign instance | The copy of a content that one campaign changes while the original stays as published | An instance (a server) |
+| Session state | What is true at the table now: hit points, initiative, what was revealed | The campaign instance |
+| VTT | Virtual tabletop: maps, tokens, fog of war; out of the MVP (D-008) | Mythotheca as a whole |
+| Trapdoor | Trapdoor Technologies, the historical reference ([note](trapdoor-technologies.md)) | - |
 
 ## Related
 
 - [The brain and its method](README.md)
+- [Trapdoor Technologies](trapdoor-technologies.md)
+- [Narrator boundary](narrator-boundary.md)

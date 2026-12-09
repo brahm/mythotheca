@@ -14,5 +14,8 @@ on top.
 
 ## Changes since 0.0.0 (unreleased)
 
+* Added: The goals, the first 25 decisions, the plan of the Discovery
+  (eight fronts of research that end in the choice of an MVP), the rules
+  of research and the boundary with the commercial Narrator project. #2
 * Added: The project rules, the documentation skeleton, the backlog
   register and the progress dashboard.
