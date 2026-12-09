@@ -3,3 +3,4 @@
 date	source	pr	head	fingerprint	engine	files	reviewed	skipped	critical	high	medium	low	fixed	deferred	dismissed	open	open_blocking	behavior_changes	categories
 2026-12-08	local		6d305c1f8e32	4ec37e39e1c8056f	git	24	24	0	0	0	0	0	0	0	0	0	0	1	
 2026-12-08	ci	2	63a22adba57e		ocr	2	2	0	0	0	0	0				0	0	2	
+2026-12-08	local		6608043f1c75	839ec6a5dcb17d57	git	3	3	0	0	0	0	0	0	0	0	0	0	0	
