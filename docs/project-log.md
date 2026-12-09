@@ -53,6 +53,13 @@ them with no central authority.
 - Nothing was left undone. The checks of a language wait for the first
   code (D-025).
 
+### 2026-12-08: the README
+
+- The README was rewritten from the plan: the problem, the state of the
+  phases, the MVP hypothesis, the principles, the boundary with the
+  Narrator and where to read more. #3
+- No decision was taken and nothing was left undone.
+
 ## Decisions, with their reasons and consequences
 
 ### D-001: the target is the Discovery (2026-12-08)
