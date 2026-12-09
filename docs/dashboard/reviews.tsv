@@ -1,3 +1,4 @@
 # SPDX-FileCopyrightText: 2026 Mythotheca contributors
 # SPDX-License-Identifier: AGPL-3.0-or-later
 date	source	pr	head	fingerprint	engine	files	reviewed	skipped	critical	high	medium	low	fixed	deferred	dismissed	open	open_blocking	behavior_changes	categories
+2026-12-08	local		6d305c1f8e32	4ec37e39e1c8056f	git	24	24	0	0	0	0	0	0	0	0	0	0	1	
