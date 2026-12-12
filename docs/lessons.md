@@ -15,6 +15,7 @@ because something was not specified.
 | Id | Date | What went wrong | Cause | Guard | Status |
 | --- | --- | --- | --- | --- | --- |
 | L-001 | 2026-12-12 | The kit update from 1.23.1 left the first comment line of .github/CODEOWNERS twice, the copy dangling at the end | scripts/update-kit.py keeps the lines of CODEOWNERS that the new template lacks, and the template had reworded that comment (owner to maker), so the old line looked like one the project added | In the template: update-kit.py should skip comment lines when it merges CODEOWNERS | proposed |
+| L-002 | 2026-12-12 | The kit update from 1.23.1 renamed the skill interview-owner to interview-maker and removed humanizer, but left REUSE.toml naming the old folders, so the MIT skill fell under the project's AGPL default | scripts/update-kit.py does not take REUSE.toml, which the project never changes but the kit does | In the template: update-kit.py should take REUSE.toml, or check-all.sh should fail on a REUSE path that matches no file | proposed |
 
 | Column | Meaning |
 | --- | --- |

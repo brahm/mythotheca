@@ -281,6 +281,9 @@ the frontier profile for it.
 
 What followed. The maker can go back to `guided` with one line in
 docs/kit.toml, for a weaker model or when steps are being skipped.
+D-023 (ponytail level full) stays in force through a line of the
+`project` block of AGENTS.md, since 2.0 has no level setting and the
+frontier profile does not read docs/guided.md.
 
 ## What changed direction, and what it cost
 
