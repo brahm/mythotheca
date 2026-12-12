@@ -6,21 +6,21 @@ gives every item its phase.
 
 ## How a phase runs
 
-1. **Start:** list the inventory rows of the phase and, for each, how it
+1. Start: list the inventory rows of the phase and, for each, how it
    will be checked ([verification.md](verification.md)) and, when no
    reference defines it, its [specification](specs/README.md). Order them: what
-   unblocks other work first, then what the owner asked for first, then
+   unblocks other work first, then what the maker asked for first, then
    what carries most risk. Set the phase to `in-progress` in
    [`dashboard/phases.tsv`](dashboard/phases.tsv).
-2. **Work:** each item comes with tests, comments by the standard of
+2. Work: each item comes with tests, comments by the standard of
    [CONTRIBUTING.md](../CONTRIBUTING.md), and its inventory row updated.
 3. **Anything left undone** gets a row in
    [`backlog/deferred.tsv`](backlog/README.md) in the same pull request,
-   and the owner is told which item moved to which phase.
-4. **End:** the backlog of the phase is worked, then
+   and the maker is told which item moved to which phase.
+4. End: the backlog of the phase is worked, then
    `scripts/check-backlog.py --phase NAME` and `scripts/check-all.sh` pass.
    A row that still cannot be done moves to a named later phase, with the
-   owner told. The phase is set to `done`, and its estimate is corrected
+   maker told. The phase is set to `done`, and its estimate is corrected
    here and in [`dashboard/forecast.tsv`](dashboard/forecast.tsv).
 
 ## Phases
@@ -33,16 +33,16 @@ and the estimate in days (or text, such as "In progress").
 | --- | --- | --- | --- |
 | **P0** Planning | Goals, decisions, inventory, verification, this roadmap, and the checks passing on the empty project | - | 1 |
 | **P1** Discovery | The fronts R-001 to R-008 and the recommendation of an MVP | 8 | 17 |
-| **P2** Definition of the MVP | After the owner's choice: the target of the MVP, the architecture with its boundaries, the inventory of the MVP, the build phases and their estimate | - | 3 |
+| **P2** Definition of the MVP | After the maker's choice: the target of the MVP, the architecture with its boundaries, the inventory of the MVP, the build phases and their estimate | - | 3 |
 
 **Estimate: about 21 working days**, between 18 and 25. It is a first
 guess, with no history of this project to calibrate it, and each phase
 corrects it when it ends. The experiments of R-003 and R-004 are not
 counted: each comes with its own estimate when it is proposed (D-007).
-The interviews of R-002 depend on the owner's calendar and may stretch
+The interviews of R-002 depend on the maker's calendar and may stretch
 the dates without changing the effort (D-018).
 
-R-001 to R-007 run in parallel; R-008 depends on all of them. The owner
+R-001 to R-007 run in parallel; R-008 depends on all of them. The maker
 reviews each front when it ends (D-019). The build phases are written in
 P2, after the choice of the MVP.
 

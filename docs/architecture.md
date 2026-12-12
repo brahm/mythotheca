@@ -3,7 +3,7 @@
 How Mythotheca is built, for a person who will change it.
 
 The product has no code yet. Its parts and its technology are defined in
-phase P2, after the owner chooses the MVP (D-001, D-025). This page holds
+phase P2, after the maker chooses the MVP (D-001, D-025). This page holds
 what is already fixed: the parts of the repository during the Discovery,
 and the boundaries every later design must keep.
 

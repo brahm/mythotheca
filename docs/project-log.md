@@ -46,11 +46,11 @@ kit 2.0.
 
 ### 2026-12-08: planning
 
-- The owner brought a Discovery prompt written before the project kit
+- The maker brought a Discovery prompt written before the project kit
   was installed. A review found it too large for the project (about 80
   documents, with no limit and no central question), out of step with
   the kit, and wrong on two facts of the Trapdoor history. It was
-  rewritten as a brief, and the owner approved it with one change, on
+  rewritten as a brief, and the maker approved it with one change, on
   who conducts the interviews (D-018).
 - The project was started from that brief: the goals, 25 decisions
   (D-001 to D-025), the inventory of the Discovery (8 fronts in scope,
@@ -74,7 +74,7 @@ kit 2.0.
 
 Decision. The first phases answer five questions with opened sources and end with MVP options compared, one recommended.
 
-Why. The owner's first prompt asked for an exhaustive Discovery with no limit; the decisions that unblock the project (for whom, which first product, federated or not in the MVP) were left for its last step. The owner approved the revised brief on 2026-12-08.
+Why. The maker's first prompt asked for an exhaustive Discovery with no limit; the decisions that unblock the project (for whom, which first product, federated or not in the MVP) were left for its last step. The maker approved the revised brief on 2026-12-08.
 
 What followed. Eight fronts with a limit in days and a stopping rule each. The architecture, the build roadmap and the backlog wait for the choice of the MVP.
 
@@ -98,7 +98,7 @@ What followed. No row uses it yet.
 
 Decision. The code of the Core is AGPL-3.0-or-later.
 
-Why. The owner's principle "Free and Open Source Forever": network copyleft keeps hosted forks open. The licence does not apply to the content of users.
+Why. The maker's principle "Free and Open Source Forever": network copyleft keeps hosted forks open. The licence does not apply to the content of users.
 
 What followed. Every file carries it by `REUSE.toml`. Changing licence later needs every contributor's consent unless a CLA says otherwise, which is why D-021 comes first.
 
@@ -106,7 +106,7 @@ What followed. Every file carries it by `REUSE.toml`. Changing licence later nee
 
 Decision. The Narrator is a separate project; the Core holds no AI, no billing and no commercial code.
 
-Why. The owner asked that the Core be fully usable without the Narrator, without a commercial subscription, without language models and without servers controlled by the founder.
+Why. The maker asked that the Core be fully usable without the Narrator, without a commercial subscription, without language models and without servers controlled by the founder.
 
 What followed. Boundaries 1, 2 and 4 of the architecture. The legal independence of the Narrator is a question for a lawyer (R-006).
 
@@ -120,9 +120,9 @@ What followed. Boundary 3 of the architecture; the sketch of R-007.
 
 ### D-007: no production code in the Discovery (2026-12-08)
 
-Decision. The Discovery produces no production code; each experiment is proposed with its estimate, built on the owner's yes, and kept out of `main`.
+Decision. The Discovery produces no production code; each experiment is proposed with its estimate, built on the maker's yes, and kept out of `main`.
 
-Why. So that a hypothesis does not become a requirement by being built. The owner chose to approve each experiment, not all in advance.
+Why. So that a hypothesis does not become a requirement by being built. The maker chose to approve each experiment, not all in advance.
 
 What followed. The experiments of R-003 and R-004 are outside the estimate of the roadmap.
 
@@ -146,7 +146,7 @@ What followed. The interviews of R-002 confirm it or bring it down.
 
 Decision. A library of structured content plus preparing and running an adventure, on one instance, with open export.
 
-Why. It delivers value without a finished federation. It is a hypothesis: the owner chooses at the end of the Discovery.
+Why. It delivers value without a finished federation. It is a hypothesis: the maker chooses at the end of the Discovery.
 
 What followed. R-008 compares it with other options.
 
@@ -176,7 +176,7 @@ What followed. Rows R-014 and R-017 are out of scope.
 
 ### D-014: third-party material stays out (2026-12-08)
 
-Decision. Material of third parties never enters this repository; it stays in a local folder of the owner, outside Git.
+Decision. Material of third parties never enters this repository; it stays in a local folder of the maker, outside Git.
 
 Why. `REUSE.toml` labels every file AGPL, so a screenshot of Trapdoor would be published under a licence its holder never gave.
 
@@ -208,17 +208,17 @@ What followed. The documentation follows the default of the repository until the
 
 ### D-018: who conducts the interviews (2026-12-08)
 
-Decision. The owner names the people and conducts the talks; the agent prepares the script and writes the synthesis.
+Decision. The maker names the people and conducts the talks; the agent prepares the script and writes the synthesis.
 
-Why. The owner's answer to the brief.
+Why. The maker's answer to the brief.
 
-What followed. R-002 depends on the owner's calendar.
+What followed. R-002 depends on the maker's calendar.
 
-### D-019: the owner's review (2026-12-08)
+### D-019: the maker's review (2026-12-08)
 
-Decision. The owner reviews once per finished front, with no fixed deadline.
+Decision. The maker reviews once per finished front, with no fixed deadline.
 
-Why. The owner's attention is the bottleneck of a research phase.
+Why. The maker's attention is the bottleneck of a research phase.
 
 What followed. A front is `Done` only after that review.
 
@@ -250,7 +250,7 @@ What followed. It enters the roadmap in P2.
 
 Decision. The code is written at level full.
 
-Why. Assumed by the agent: the kit's default, and the owner named no other.
+Why. Assumed by the agent: the kit's default, and the maker named no other.
 
 What followed. None yet; there is no code.
 
@@ -258,7 +258,7 @@ What followed. None yet; there is no code.
 
 Decision. The eleven principles of goals.md hold for every phase.
 
-Why. They are the owner's, from the first prompt, kept whole.
+Why. They are the maker's, from the first prompt, kept whole.
 
 What followed. Each later decision is checked against them.
 
@@ -290,7 +290,7 @@ None yet.
 
 2026-12-08: the plan is written and phase P1, the Discovery, has not
 started. Next come its eight fronts, R-001 to R-007 in parallel and then
-R-008, each reviewed by the owner when it ends.
+R-008, each reviewed by the maker when it ends.
 
 ## Keeping this log
 
