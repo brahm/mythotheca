@@ -3,7 +3,7 @@
 How Mythotheca is built, for a person who will change it.
 
 The product has no code yet. Its parts and its technology are defined in
-phase P2, after the owner chooses the MVP (D-001, D-025). This page holds
+phase P2, after the maker chooses the MVP (D-001, D-025). This page holds
 what is already fixed: the parts of the repository during the Discovery,
 and the boundaries every later design must keep.
 
@@ -40,7 +40,7 @@ Each is a rule an agent must keep, as a sentence it can check:
 9. Nothing in the design rules out a virtual tabletop or the automation
    of rules later (D-002, D-008, D-013).
 
-A change that needs to break a boundary is a decision for the owner.
+A change that needs to break a boundary is a decision for the maker.
 
 A separate repository, process or server, and communication through an
 API, are not enough to make a program legally independent of an AGPL

@@ -7,8 +7,8 @@ result is recorded. "It looks right" is not a check.
 
 | Reference | Used for | Where it runs |
 | --- | --- | --- |
-| The owner's brief of 2026-12-08, as written in [goals.md](goals.md) and the [inventory](inventory/README.md) | The deliverable, the limit in days and the stopping rule of each front | By reading, when the front ends |
-| The sources of each front, opened and read, listed in its page of [research](research/README.md) | Every important claim of a research page | By reading; the owner checks a sample |
+| The maker's brief of 2026-12-08, as written in [goals.md](goals.md) and the [inventory](inventory/README.md) | The deliverable, the limit in days and the stopping rule of each front | By reading, when the front ends |
+| The sources of each front, opened and read, listed in its page of [research](research/README.md) | Every important claim of a research page | By reading; the maker checks a sample |
 | SRD 5.1 (CC BY 4.0) and one content under the ORC licence (D-012) | The examples of the content model, R-003 | In the specification of R-003, as worked examples |
 
 When two sources disagree, the page says so and names the one it follows
@@ -20,14 +20,14 @@ A front is `Done` when all of these hold, and its inventory row says so:
 
 1. Its deliverable exists at the path named in the row.
 2. Its stopping rule is met, or the page says what is missing and the
-   owner chose to stop.
+   maker chose to stop.
 3. Every important claim cites a source of the page's catalogue, and
    every source of the catalogue was opened and read
    ([the rules of research](research/README.md)).
 4. Fact, reconstruction and proposal are told apart on the page.
-5. The owner reviewed it (D-019).
+5. The maker reviewed it (D-019).
 
-An experiment that the owner approved has acceptance criteria in a page
+An experiment that the maker approved has acceptance criteria in a page
 of [specs](specs/README.md) before it is built (D-007).
 
 ## Reference cases

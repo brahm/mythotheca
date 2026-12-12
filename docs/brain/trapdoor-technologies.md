@@ -29,7 +29,7 @@ away ([goals](../goals.md#the-problem)).
 
 ## Starting sources to validate
 
-The 19 addresses the owner gathered before the Discovery. Only the
+The 19 addresses the maker gathered before the Discovery. Only the
 Tribality page of August 2015 was opened so far; R-001 validates each
 one and records the result.
 

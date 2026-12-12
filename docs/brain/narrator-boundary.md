@@ -7,7 +7,7 @@ Updated: 2026-12-08
 
 ## What we know
 
-The Narrator is the owner's planned assistant for game masters, with AI:
+The Narrator is the maker's planned assistant for game masters, with AI:
 it would listen to a session with consent, transcribe it, follow the
 story and suggest adaptations. It has its own repository, cycle and
 licence, and may pay for the upkeep of the Core. Audio capture,
