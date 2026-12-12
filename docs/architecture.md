@@ -40,7 +40,7 @@ Each is a rule an agent must keep, as a sentence it can check:
 9. Nothing in the design rules out a virtual tabletop or the automation
    of rules later (D-002, D-008, D-013).
 
-A change that needs to break a boundary is a decision for the owner.
+A change that needs to break a boundary is a decision for the maker.
 
 A separate repository, process or server, and communication through an
 API, are not enough to make a program legally independent of an AGPL

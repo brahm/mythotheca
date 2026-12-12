@@ -9,7 +9,7 @@ Updated: 2026-12-08
 
 | Word | Meaning here | Not to be confused with |
 | --- | --- | --- |
-| Owner | The person who decides, supervises and approves the work: the founder | A contributor, who proposes |
+| Maker | The person who decides, supervises and approves the work: the founder. Pages written before the kit 2.0 call them the owner | A contributor, who proposes |
 | Core | This repository: the community product, AGPL-3.0-or-later | The Narrator |
 | Narrator | The separate commercial assistant with AI ([note](narrator-boundary.md)) | A game master |
 | Game master | The person who prepares and runs the game; the first user (D-009) | The Narrator |

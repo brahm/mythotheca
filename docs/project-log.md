@@ -6,12 +6,11 @@ decision led to. It is the source for posts about the project and for the
 project page, and the long form of [decisions.md](decisions.md), which
 keeps one row per decision.
 
-**This is a living document.** Whoever closes a set of tasks adds an entry
-to [the timeline](#timeline) and, when a decision was taken or replaced, to
-[the decisions](#decisions-with-their-reasons-and-consequences). See
-[Keeping this log](#keeping-this-log).
+This is a living document. [The timeline](#timeline) is built from the
+pull requests merged into main; [the decisions](#decisions-with-their-reasons-and-consequences)
+are written by hand. See [Keeping this log](#keeping-this-log).
 
-Dates are the owner's local dates (America/Sao_Paulo).
+Dates are the maker's local dates (America/Sao_Paulo).
 
 ## Mythotheca in one paragraph
 
@@ -35,6 +34,15 @@ authors, publishers and communities keep their own libraries and connect
 them with no central authority.
 
 ## Timeline
+
+Each change merged into main, newest first, with the description of its
+pull request: what was delivered, the decisions it follows or assumed,
+and what was left undone. `scripts/records.py` writes it between the
+markers. The entries below the markers were written by hand before the
+kit 2.0.
+
+<!-- records: begin, after 75e5715 -->
+<!-- records: end -->
 
 ### 2026-12-08: planning
 
@@ -64,203 +72,215 @@ them with no central authority.
 
 ### D-001: the target is the Discovery (2026-12-08)
 
-**Decision.** The first phases answer five questions with opened sources and end with MVP options compared, one recommended.
+Decision. The first phases answer five questions with opened sources and end with MVP options compared, one recommended.
 
-**Why.** The owner's first prompt asked for an exhaustive Discovery with no limit; the decisions that unblock the project (for whom, which first product, federated or not in the MVP) were left for its last step. The owner approved the revised brief on 2026-12-08.
+Why. The owner's first prompt asked for an exhaustive Discovery with no limit; the decisions that unblock the project (for whom, which first product, federated or not in the MVP) were left for its last step. The owner approved the revised brief on 2026-12-08.
 
-**What followed.** Eight fronts with a limit in days and a stopping rule each. The architecture, the build roadmap and the backlog wait for the choice of the MVP.
+What followed. Eight fronts with a limit in days and a stopping rule each. The architecture, the build roadmap and the backlog wait for the choice of the MVP.
 
 ### D-002: out-of-scope items are kept (2026-12-08)
 
-**Decision.** Out-of-scope items keep their row and their reason, and the architecture must not rule them out.
+Decision. Out-of-scope items keep their row and their reason, and the architecture must not rule them out.
 
-**Why.** A rule of the project kit: what was cut can come back by a decision, and nobody rebuilds the list from memory.
+Why. A rule of the project kit: what was cut can come back by a decision, and nobody rebuilds the list from memory.
 
-**What followed.** Rows R-009 to R-022.
+What followed. Rows R-009 to R-022.
 
 ### D-003: not applicable (2026-12-08)
 
-**Decision.** What has no meaning on this platform is marked N/A.
+Decision. What has no meaning on this platform is marked N/A.
 
-**Why.** A rule of the project kit.
+Why. A rule of the project kit.
 
-**What followed.** No row uses it yet.
+What followed. No row uses it yet.
 
 ### D-004: AGPL-3.0-or-later (2026-12-08)
 
-**Decision.** The code of the Core is AGPL-3.0-or-later.
+Decision. The code of the Core is AGPL-3.0-or-later.
 
-**Why.** The owner's principle "Free and Open Source Forever": network copyleft keeps hosted forks open. The licence does not apply to the content of users.
+Why. The owner's principle "Free and Open Source Forever": network copyleft keeps hosted forks open. The licence does not apply to the content of users.
 
-**What followed.** Every file carries it by `REUSE.toml`. Changing licence later needs every contributor's consent unless a CLA says otherwise, which is why D-021 comes first.
+What followed. Every file carries it by `REUSE.toml`. Changing licence later needs every contributor's consent unless a CLA says otherwise, which is why D-021 comes first.
 
 ### D-005: the Narrator is separate (2026-12-08)
 
-**Decision.** The Narrator is a separate project; the Core holds no AI, no billing and no commercial code.
+Decision. The Narrator is a separate project; the Core holds no AI, no billing and no commercial code.
 
-**Why.** The owner asked that the Core be fully usable without the Narrator, without a commercial subscription, without language models and without servers controlled by the founder.
+Why. The owner asked that the Core be fully usable without the Narrator, without a commercial subscription, without language models and without servers controlled by the founder.
 
-**What followed.** Boundaries 1, 2 and 4 of the architecture. The legal independence of the Narrator is a question for a lawyer (R-006).
+What followed. Boundaries 1, 2 and 4 of the architecture. The legal independence of the Narrator is a question for a lawyer (R-006).
 
 ### D-006: no reserved API (2026-12-08)
 
-**Decision.** No essential API of the Core is reserved to official products.
+Decision. No essential API of the Core is reserved to official products.
 
-**Why.** The trust of the community, and competitors and community tools on equal terms.
+Why. The trust of the community, and competitors and community tools on equal terms.
 
-**What followed.** Boundary 3 of the architecture; the sketch of R-007.
+What followed. Boundary 3 of the architecture; the sketch of R-007.
 
 ### D-007: no production code in the Discovery (2026-12-08)
 
-**Decision.** The Discovery produces no production code; each experiment is proposed with its estimate, built on the owner's yes, and kept out of `main`.
+Decision. The Discovery produces no production code; each experiment is proposed with its estimate, built on the owner's yes, and kept out of `main`.
 
-**Why.** So that a hypothesis does not become a requirement by being built. The owner chose to approve each experiment, not all in advance.
+Why. So that a hypothesis does not become a requirement by being built. The owner chose to approve each experiment, not all in advance.
 
-**What followed.** The experiments of R-003 and R-004 are outside the estimate of the roadmap.
+What followed. The experiments of R-003 and R-004 are outside the estimate of the roadmap.
 
 ### D-008: the VTT is out of the MVP (2026-12-08)
 
-**Decision.** The virtual tabletop is out of the MVP and kept on record.
+Decision. The virtual tabletop is out of the MVP and kept on record.
 
-**Why.** The experience of the story must not depend on it, and it avoids a direct contest with Foundry and Roll20 at the start.
+Why. The experience of the story must not depend on it, and it avoids a direct contest with Foundry and Roll20 at the start.
 
-**What followed.** Row R-013; boundary 9.
+What followed. Row R-013; boundary 9.
 
 ### D-009: the first user (2026-12-08)
 
-**Decision.** The first user is the game master who prepares and runs an adventure of a system with an open SRD.
+Decision. The first user is the game master who prepares and runs an adventure of a system with an open SRD.
 
-**Why.** The first prompt listed seven personas and no pain. One user gives the Discovery a concrete question.
+Why. The first prompt listed seven personas and no pain. One user gives the Discovery a concrete question.
 
-**What followed.** The interviews of R-002 confirm it or bring it down.
+What followed. The interviews of R-002 confirm it or bring it down.
 
 ### D-010: the MVP hypothesis (2026-12-08)
 
-**Decision.** A library of structured content plus preparing and running an adventure, on one instance, with open export.
+Decision. A library of structured content plus preparing and running an adventure, on one instance, with open export.
 
-**Why.** It delivers value without a finished federation. It is a hypothesis: the owner chooses at the end of the Discovery.
+Why. It delivers value without a finished federation. It is a hypothesis: the owner chooses at the end of the Discovery.
 
-**What followed.** R-008 compares it with other options.
+What followed. R-008 compares it with other options.
 
 ### D-011: federation after the MVP (2026-12-08)
 
-**Decision.** Federation follows the single-instance MVP, proven with two independent instances, starting with metadata and open content.
+Decision. Federation follows the single-instance MVP, proven with two independent instances, starting with metadata and open content.
 
-**Why.** Access control and sale of content across a federated network are open problems.
+Why. Access control and sale of content across a federated network are open problems.
 
-**What followed.** R-004 describes commercial distribution and revocation only as problems (R-015).
+What followed. R-004 describes commercial distribution and revocation only as problems (R-015).
 
 ### D-012: the reference systems (2026-12-08)
 
-**Decision.** SRD 5.1 (CC BY 4.0) and one content under the ORC licence test the content model.
+Decision. SRD 5.1 (CC BY 4.0) and one content under the ORC licence test the content model.
 
-**Why.** Open content carries no legal risk, and two systems test the claim of being system-agnostic.
+Why. Open content carries no legal risk, and two systems test the claim of being system-agnostic.
 
-**What followed.** R-006 checks both licences before R-003 uses the texts.
+What followed. R-006 checks both licences before R-003 uses the texts.
 
 ### D-013: rules as content first (2026-12-08)
 
-**Decision.** Rules start as structured content with schemas; automation is optional, per system, after the MVP.
+Decision. Rules start as structured content with schemas; automation is optional, per system, after the MVP.
 
-**Why.** A universal rules engine is the largest technical risk, and running third-party rule code is a security risk.
+Why. A universal rules engine is the largest technical risk, and running third-party rule code is a security risk.
 
-**What followed.** Rows R-014 and R-017 are out of scope.
+What followed. Rows R-014 and R-017 are out of scope.
 
 ### D-014: third-party material stays out (2026-12-08)
 
-**Decision.** Material of third parties never enters this repository; it stays in a local folder of the owner, outside Git.
+Decision. Material of third parties never enters this repository; it stays in a local folder of the owner, outside Git.
 
-**Why.** `REUSE.toml` labels every file AGPL, so a screenshot of Trapdoor would be published under a licence its holder never gave.
+Why. `REUSE.toml` labels every file AGPL, so a screenshot of Trapdoor would be published under a licence its holder never gave.
 
-**What followed.** Rule 6 of the research rules; rule 15 of AGENTS.md.
+What followed. Rule 6 of the research rules; rule 15 of AGENTS.md.
 
 ### D-015: Trapdoor: lessons only (2026-12-08)
 
-**Decision.** The research on Trapdoor delivers one document of lessons.
+Decision. The research on Trapdoor delivers one document of lessons.
 
-**Why.** The first prompt gave the company almost half of its text, with a gallery and frame-by-frame analysis. The value is in the lessons.
+Why. The first prompt gave the company almost half of its text, with a gallery and frame-by-frame analysis. The value is in the lessons.
 
-**What followed.** R-001 has 2 to 3 days; R-009 and R-010 are out of scope.
+What followed. R-001 has 2 to 3 days; R-009 and R-010 are out of scope.
 
 ### D-016: the kit and the languages (2026-12-08)
 
-**Decision.** The Discovery follows the project kit; the repository is in English, reports and the dashboard in Brazilian Portuguese.
+Decision. The Discovery follows the project kit; the repository is in English, reports and the dashboard in Brazilian Portuguese.
 
-**Why.** The first prompt proposed a second tree of documents beside the kit's. One place per record, and `scripts/check-all.sh` checks those places.
+Why. The first prompt proposed a second tree of documents beside the kit's. One place per record, and `scripts/check-all.sh` checks those places.
 
-**What followed.** The only new directory is `docs/research`.
+What followed. The only new directory is `docs/research`.
 
 ### D-017: auxiliary licences are candidates (2026-12-08)
 
-**Decision.** SDK in Apache-2.0, federation specification in CC0-1.0 and documentation in CC-BY-SA-4.0 are candidates, validated in R-006.
+Decision. SDK in Apache-2.0, federation specification in CC0-1.0 and documentation in CC-BY-SA-4.0 are candidates, validated in R-006.
 
-**Why.** None was examined yet.
+Why. None was examined yet.
 
-**What followed.** The documentation follows the default of the repository until then.
+What followed. The documentation follows the default of the repository until then.
 
 ### D-018: who conducts the interviews (2026-12-08)
 
-**Decision.** The owner names the people and conducts the talks; the agent prepares the script and writes the synthesis.
+Decision. The owner names the people and conducts the talks; the agent prepares the script and writes the synthesis.
 
-**Why.** The owner's answer to the brief.
+Why. The owner's answer to the brief.
 
-**What followed.** R-002 depends on the owner's calendar.
+What followed. R-002 depends on the owner's calendar.
 
 ### D-019: the owner's review (2026-12-08)
 
-**Decision.** The owner reviews once per finished front, with no fixed deadline.
+Decision. The owner reviews once per finished front, with no fixed deadline.
 
-**Why.** The owner's attention is the bottleneck of a research phase.
+Why. The owner's attention is the bottleneck of a research phase.
 
-**What followed.** A front is `Done` only after that review.
+What followed. A front is `Done` only after that review.
 
 ### D-020: the copyright holder (2026-12-08)
 
-**Decision.** The headers keep "Mythotheca contributors" until R-006; the founder is credited in AUTHORS.md.
+Decision. The headers keep "Mythotheca contributors" until R-006; the founder is credited in AUTHORS.md.
 
-**Why.** The question belongs with DCO or CLA.
+Why. The question belongs with DCO or CLA.
 
-**What followed.** AUTHORS.md was added.
+What followed. AUTHORS.md was added.
 
 ### D-021: no outside contributions yet (2026-12-08)
 
-**Decision.** No outside contribution is accepted during the Discovery.
+Decision. No outside contribution is accepted during the Discovery.
 
-**Why.** With the AGPL, the terms of contribution decide whether the licence can ever change; they must be chosen before the first contributor.
+Why. With the AGPL, the terms of contribution decide whether the licence can ever change; they must be chosen before the first contributor.
 
-**What followed.** CONTRIBUTING.md says so.
+What followed. CONTRIBUTING.md says so.
 
 ### D-022: security audit before the first public instance (2026-12-08)
 
-**Decision.** A phase `Security audit` runs before the first public instance with real users.
+Decision. A phase `Security audit` runs before the first public instance with real users.
 
-**Why.** Assumed by the agent: the kit asks for one before each milestone critical for security, and a federated server exposed to the internet is one.
+Why. Assumed by the agent: the kit asks for one before each milestone critical for security, and a federated server exposed to the internet is one.
 
-**What followed.** It enters the roadmap in P2.
+What followed. It enters the roadmap in P2.
 
 ### D-023: ponytail level full (2026-12-08)
 
-**Decision.** The code is written at level full.
+Decision. The code is written at level full.
 
-**Why.** Assumed by the agent: the kit's default, and the owner named no other.
+Why. Assumed by the agent: the kit's default, and the owner named no other.
 
-**What followed.** None yet; there is no code.
+What followed. None yet; there is no code.
 
 ### D-024: the principles (2026-12-08)
 
-**Decision.** The eleven principles of goals.md hold for every phase.
+Decision. The eleven principles of goals.md hold for every phase.
 
-**Why.** They are the owner's, from the first prompt, kept whole.
+Why. They are the owner's, from the first prompt, kept whole.
 
-**What followed.** Each later decision is checked against them.
+What followed. Each later decision is checked against them.
 
 ### D-025: no technology before P2 (2026-12-08)
 
-**Decision.** No technology of the product is chosen before phase P2.
+Decision. No technology of the product is chosen before phase P2.
 
-**Why.** Assumed by the agent: the first prompt forbade an irreversible choice of technology without alternatives, and the MVP is not chosen.
+Why. Assumed by the agent: the first prompt forbade an irreversible choice of technology without alternatives, and the MVP is not chosen.
 
-**What followed.** `scripts/check-all.sh` has no check of a language yet.
+What followed. `scripts/check-all.sh` has no check of a language yet.
+
+### D-026: the frontier profile (2026-12-12)
+
+Decision. The kit runs in the frontier profile: the rules of AGENTS.md
+alone, without the steps of docs/guided.md at every task.
+
+Why. Assumed by the agent when the kit went from 1.23.1 to 2.0.1. The
+agents of this project run on Claude Opus, and docs/profiles.tsv names
+the frontier profile for it.
+
+What followed. The maker can go back to `guided` with one line in
+docs/kit.toml, for a weaker model or when steps are being skipped.
 
 ## What changed direction, and what it cost
 
@@ -274,16 +294,17 @@ R-008, each reviewed by the owner when it ends.
 
 ## Keeping this log
 
-This log is one of the documents updated throughout the project, with the
+This log is one of the documents kept throughout the project, with the
 inventory, the backlog register, the dashboard and HISTORY.md.
 
-1. At the end of each set of tasks, add an entry to the timeline: the
-   date, what was delivered with its pull requests, and what was left
-   undone and where it went. Add the same changes, one short line each, to
-   [HISTORY.md](../HISTORY.md).
-2. When the owner takes a decision, or one is replaced, add it to
+1. The timeline and [HISTORY.md](../HISTORY.md) are written once, as the
+   title and the description of each pull request, which become the
+   commit message on main when it is merged with squash.
+   `python3 scripts/records.py` copies them here; never edit them
+   between the markers.
+2. When the maker takes a decision, or one is replaced, add it to
    [decisions.md](decisions.md) first, then here with its reason, in the
-   owner's words where they exist, and its consequences. Never rewrite an
+   maker's words where they exist, and its consequences. Never rewrite an
    old entry to fit a new decision: add the new one and say what it
    replaced.
 3. When a consequence only shows later (an estimate missed, a decision

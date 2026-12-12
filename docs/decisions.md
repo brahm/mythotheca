@@ -2,22 +2,23 @@
 
 One row per decision, newest first. A decision is never erased: when
 another replaces it, its status becomes "Replaced by D-nnn" and it moves to
-the second table. The owner of the project takes the decisions; the date is
+the second table. The maker of the project takes the decisions; the date is
 the day they were taken. The reason and the consequences of each one are
 in the [project log](project-log.md#decisions-with-their-reasons-and-consequences).
 
-Agents and contributors do not take the owner's decisions: the goal, the
+Agents and contributors do not take the maker's decisions: the goal, the
 scope, and anything that conflicts with a row of this page. When a task
-conflicts with a current decision, they stop and ask the owner. What the
-owner left unspecified and the work needs, an agent settles so that the
+conflicts with a current decision, they stop and ask the maker. What the
+maker left unspecified and the work needs, an agent settles so that the
 work keeps moving, and records here with its reason and the status
-"Current (assumed, not contested)" until the owner confirms it or replaces
-it. Rule 3 of [AGENTS.md](../AGENTS.md) draws the line.
+"Current (assumed, not contested)" until the maker confirms it or replaces
+it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draws the line.
 
 ## Current
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current (assumed, not contested) |
 | D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current (assumed, not contested) |
 | D-024 | 2026-12-08 | The eleven principles of goals.md hold for every phase; changing one is the owner's decision | Current |
 | D-023 | 2026-12-08 | The code is written at ponytail level full | Current (assumed, not contested) |
