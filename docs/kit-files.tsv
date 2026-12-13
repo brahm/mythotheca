@@ -74,7 +74,8 @@ CLAUDE.md	98c50e0b2808e9d8bdbd8556287b0bef3646f410
 docs/backlog/README.md	41bcecbe08ec7a45a6e059f03bc391727cbdc9e7
 docs/dashboard/README.md	8f18a53fde2160f6246532a5a3068079910f2e82
 docs/guided.md	305641fb2e208eec47a313ba5d044ab90a90ee4a
-docs/kit.md	026d14e7590843956ceba9054bdf781946257891
+docs/inventory/README.md	11477e65eebbe225b9472a82204a8e9fc31ec2d3
+docs/kit.md	5390b4f0fa5413326386ae0772c03c1406cefd63
 docs/profiles.tsv	f77eeeb5cd24bf69bf47ba1bbe326b9c5e394e6b
 docs/review.md	38f025a9a70a2e3b7efd94e5c688efade4f02798
 docs/security/README.md	fd8623061165eee23634a95e3f027a56a10386a3
@@ -84,7 +85,7 @@ scripts/brain.py	f9b0a489b2d9eb296e3f93da603fe2ebc2b72774
 scripts/check-all.sh	683a0378717872050c09ce31ef9bb82b2fb33f5b
 scripts/check-backlog.py	8da4d60c372d6b815c9c46e739541d74c7e80024
 scripts/check-docs.py	e5041a5d19659fca10bb3b78fb1aa574f2506972
-scripts/check-evidence.py	6039e3c53bc504d0d42a8e0c086db6bd0543f99e
+scripts/check-evidence.py	6520c48b304691b058663ac2b514336e31910c5f
 scripts/check-prose.py	b6934d8270fdac00ba945cda83aaff73849d0c26
 scripts/code-graph.sh	a7615eaffcad117c943f0707ed7b7ca12bc8bcd9
 scripts/dashboard.py	72460e10fe96abee284d5f5bdf90f439a91bd561
@@ -95,6 +96,6 @@ scripts/review-report.py	f8f464750dfe8f6f4ad0e4f5b11101695de9551c
 scripts/review.py	3a9608cc56a1fcb8d55855f7d7e87656c62817e0
 scripts/security.py	be11fda6d4a3ef0b7f8bdaa09f22007258595c9f
 scripts/sessions.py	487c06c2648f9e9531f9ff62abedcb3692fd446d
-scripts/setup-github.sh	b1d4a08b33cb64a93954dfbb9d50f30ca2d14016
+scripts/setup-github.sh	395bbe17dd44bd350731e3fac35b210143fbe145
 scripts/status.py	a23b30350f19e2a76099b71bd70e9f420e7710ea
 scripts/update-kit.py	a886b23f1780f4e9286c564eb355f88e08074368
