@@ -52,7 +52,8 @@ the end, so that nobody answers to please.
 The maker says who they are and that no answer is right or wrong. They
 say what the notes are for, that the notes carry no name, that an AI tool
 helps to summarise them, and that a summary without names becomes public.
-The person may skip a question, stop, or withdraw later. Two questions
+The notes are deleted when the Discovery ends. The person may skip a
+question, stop, or withdraw later through the same contact. Two questions
 follow, and the answers go in the notes:
 
 - May I take notes for this purpose?
@@ -119,6 +120,7 @@ happened. After a question, wait about five seconds.
 The maker fills one sheet on the same day, under a code (E01, E02). The
 list that ties codes to names stays with the maker, outside the project.
 The notes stay out of this repository too; only the synthesis enters it.
+The maker deletes the list and the notes when the Discovery ends.
 
 The sheet holds the date, the profile, the two answers about consent, the
 systems, whether the person plays in person or online, the tools and where
@@ -151,16 +153,16 @@ None yet. No talk has happened.
 
 ## Sources
 
-Each was opened on 2026-12-22 through a reader that returned excerpts from
-a stored copy, so none was read in full. The excerpts hold the points in
-the last column and nothing more is claimed from them. The archived
-address is missing from all three (see the log).
+Read on 2026-12-22 on the site of each publisher. The two articles and the
+guide were read in full; of the law, articles 5, 6, 8 and 9. The archived
+address is missing from all four (see the log).
 
 | Source | Author | Published | Accessed | Kind | Archived | Used for |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | GOV.UK Service Manual | 2017-02-21 | 2026-12-22, excerpts | Official primary | Gap | A discussion guide with an introduction, starter and follow-up questions; open and neutral questions; "stories and real examples"; 30 minutes to 2 hours; informed consent |
-| [The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/) | Maria Rosala, Nielsen Norman Group | 2020-01-26 | 2026-12-22, excerpts | Reliable secondary | Gap | Asking for one specific time, the good one first and then the bad one. Its limits: memory fails, and people recall extreme events more than typical ones |
-| [Law 13.709 of 2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm) | Presidency of Brazil | 2018-08-14 | 2026-12-22, excerpts | Official primary | Gap | Article 5, XII; article 6, I and III; article 8, paragraphs 4 and 5: consent is informed and for a stated purpose, a generic one is void, it can be withdrawn at any time, and only the data needed is kept |
+| [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | GOV.UK Service Manual | 2017-02-21 | 2026-12-22 | Official primary | Gap | A discussion guide with an introduction, starter and follow-up questions; open and neutral questions; "stories and real examples"; 30 minutes to 2 hours; informed consent |
+| [The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/) | Maria Rosala, Nielsen Norman Group | 2020-01-26 | 2026-12-22 | Reliable secondary | Gap | Asking for one specific time, the good one first and then the bad one. Its limits: memory fails, and people recall extreme events more than typical ones |
+| [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) | Maria Rosala and Kara Pernice, Nielsen Norman Group | 2023-09-17, reviewed 2026-07-15 | 2026-12-22 | Reliable secondary | Gap | Asking about a specific event to jog the memory; starting easy; testing the guide in the first talk. Its limits: people may answer to look good, and leading questions spoil the answers |
+| [Law 13.709 of 2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm) | Presidency of Brazil | 2018-08-14 | 2026-12-22 | Official primary | Gap | Article 5, XII; article 6, I and III; article 8, paragraphs 2, 4 and 5; article 9, I, II and IV: consent is informed and for a stated purpose, its proof falls on who collects, a generic one is void, it can be withdrawn at any time, only the data needed is kept, and the person knows for how long and whom to contact |
 
 The rest of the script is a proposal of this project: the split by
 profile, the wording of the questions, the five seconds of silence, the
@@ -171,11 +173,9 @@ page is not legal advice; front R-006 holds the questions for a lawyer.
 
 - 2026-12-22. Searches: "GOV.UK service manual user research in-depth
   interviews", "Nielsen Norman Group critical incident technique" and
-  "LGPD Lei 13.709 consentimento". The Nielsen Norman Group article on user
-  interviews could not be read: two tries met a limit of the reader. It is
-  not cited.
+  "LGPD Lei 13.709 consentimento".
 - Limit: the critical incident questions favour extreme events. The
   question on the last session prepared balances them with an ordinary one.
 - Gap: the archived addresses. The Internet Archive could not be reached
-  from the agent's environment on 2026-12-22. The full reading of the
-  three sources is also missing. Both are due before R-002 is done.
+  from the agent's environment on 2026-12-22. They are due before R-002 is
+  done.

@@ -288,9 +288,10 @@ frontier profile does not read docs/guided.md.
 ### D-027: how the interviews run (2026-12-22)
 
 Decision. A talk takes 45 minutes, with adults only and no audio. The
-notes carry a code and stay outside the repository. The first five talks
-are three game masters, one author and one organiser. The thresholds that
-test D-009 and D-010 are written before the first talk.
+notes carry a code, stay outside the repository and are deleted when the
+Discovery ends. The first five talks are three game masters, one author
+and one organiser. The thresholds that test D-009 and D-010 are written
+before the first talk.
 
 Why. Assumed by the agent: D-018 says who conducts the talks and nothing
 about how. Notes without names keep the least personal data. A threshold
