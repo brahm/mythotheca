@@ -323,9 +323,10 @@ script for talks was rewritten the same day, before anyone was invited.
 
 ## Where the project stands, and what comes next
 
-2026-12-22: phase P1, the Discovery, has started with the form of
-the interviews (R-002). The other fronts up to R-007 run in parallel, and
-then R-008, each reviewed by the maker when it ends.
+2026-12-22: phase P1, the Discovery, is in progress. The lessons of
+Trapdoor (R-001) are done, and the interviews (R-002) wait for the answers
+to their form. The fronts R-003 to R-007 run in parallel, and then R-008,
+each reviewed by the maker when it ends.
 
 ## Keeping this log
 
