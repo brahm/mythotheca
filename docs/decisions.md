@@ -18,11 +18,11 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
-| D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current (assumed, not contested) |
-| D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current (assumed, not contested) |
+| D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current |
+| D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current |
 | D-024 | 2026-12-08 | The eleven principles of goals.md hold for every phase; changing one is the maker's decision | Current |
-| D-023 | 2026-12-08 | The code is written at ponytail level full | Current (assumed, not contested) |
-| D-022 | 2026-12-08 | A phase `Security audit` runs before the first public instance with real users; it enters the roadmap in P2 | Current (assumed, not contested) |
+| D-023 | 2026-12-08 | The code is written at ponytail level full, the middle of the three levels (lite, full, ultra) | Current |
+| D-022 | 2026-12-08 | A phase `Security audit` runs before the first public instance with real users; it enters the roadmap in P2 | Current |
 | D-021 | 2026-12-08 | No outside contribution is accepted during the Discovery, until DCO or CLA is decided in R-006 | Current |
 | D-020 | 2026-12-08 | The copyright holder in the headers stays "Mythotheca contributors" until R-006; the founder is credited in AUTHORS.md | Current |
 | D-019 | 2026-12-08 | The maker reviews once per finished front, with no fixed deadline | Current |
