@@ -253,7 +253,8 @@ Archive could not be reached. "No date" means that the page shows none.
 
 ### The 19 starting sources
 
-Fourteen of the nineteen were opened and read. The other five are gaps.
+Fourteen of the nineteen were opened and read. The other five are
+gaps, and the maker accepted on 2026-12-22 to close the front without them.
 
 | Starting address | Result |
 | --- | --- |

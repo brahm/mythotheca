@@ -1,3 +1,4 @@
 # SPDX-FileCopyrightText: 2026 Mythotheca contributors
 # SPDX-License-Identifier: AGPL-3.0-or-later
 id	date	item	rows	task_set	reason	from_phase	to_phase	status	closed_by
+B-001	2026-12-22	Evidence files named as the documentation says: scripts/check-evidence.py ignores docs/parity/F-012-export.md, its own example, because it refuses a hyphen after the id	-	R-001 lessons of Trapdoor	Found while closing R-001, outside its task; the file was named R-001.md instead. The script belongs to the kit, so the fix goes to the template	P1	P2	open	-
