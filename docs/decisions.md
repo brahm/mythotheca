@@ -18,6 +18,8 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-028 | 2026-12-22 | Interviews: everyone answers in writing, in a form (Google Forms) that the maker shares; the maker chooses the people; the agent prepares the form and writes the synthesis from the answers | Current |
+| D-027 | 2026-12-22 | Interviews: adults only, about 20 minutes to answer, no name asked, the answers outside the repository and deleted when the Discovery ends; the first five are three game masters, one author and one organiser; the thresholds that test D-009 and D-010 are in docs/research/interviews.md | Current (assumed, not contested) |
 | D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current |
 | D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current |
 | D-024 | 2026-12-08 | The eleven principles of goals.md hold for every phase; changing one is the maker's decision | Current |
@@ -26,7 +28,6 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 | D-021 | 2026-12-08 | No outside contribution is accepted during the Discovery, until DCO or CLA is decided in R-006 | Current |
 | D-020 | 2026-12-08 | The copyright holder in the headers stays "Mythotheca contributors" until R-006; the founder is credited in AUTHORS.md | Current |
 | D-019 | 2026-12-08 | The maker reviews once per finished front, with no fixed deadline | Current |
-| D-018 | 2026-12-08 | Interviews: the maker names the people and conducts the talks; the agent prepares the script and writes the synthesis from the notes | Current |
 | D-017 | 2026-12-08 | Auxiliary licences are candidates to validate in R-006 (SDK Apache-2.0, federation specification CC0-1.0, documentation CC-BY-SA-4.0); until then the documentation follows the default of the repository | Current |
 | D-016 | 2026-12-08 | The Discovery follows the project kit: each record in the kit's place, the repository in English, reports to the maker and the dashboard in Brazilian Portuguese | Current |
 | D-015 | 2026-12-08 | The research on Trapdoor Technologies delivers one document of lessons, with no visual archive and no reconstruction of screens | Current |
@@ -49,3 +50,4 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-018 | 2026-12-08 | Interviews: the maker names the people and conducts the talks; the agent prepares the script and writes the synthesis from the notes | Replaced by D-028 |

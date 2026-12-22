@@ -39,8 +39,8 @@ and the estimate in days (or text, such as "In progress").
 guess, with no history of this project to calibrate it, and each phase
 corrects it when it ends. The experiments of R-003 and R-004 are not
 counted: each comes with its own estimate when it is proposed (D-007).
-The interviews of R-002 depend on the maker's calendar and may stretch
-the dates without changing the effort (D-018).
+The interviews of R-002 depend on when people answer the form and may
+stretch the dates without changing the effort (D-028).
 
 R-001 to R-007 run in parallel; R-008 depends on all of them. The maker
 reviews each front when it ends (D-019). The build phases are written in
