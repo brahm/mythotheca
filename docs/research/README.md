@@ -49,7 +49,7 @@ They hold for every front, with the rules of [AGENTS.md](../../AGENTS.md).
    returning the sources it opened. The synthesis checks a sample before
    it accepts a result.
 9. Real data of players enters no example. An interview is
-   summarised without naming the person, unless they allowed it (D-018).
+   summarised without naming the person, unless they allowed it (D-027).
 10. A hypothesis does not become a requirement. Every choice of
     technology or of scope appears with its alternatives, its cost and
     its risk, as a decision to take.

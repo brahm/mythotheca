@@ -1,17 +1,18 @@
 # Interviews
 
-Front R-002 of the [Discovery](../roadmap.md). On 2026-12-22 the script is
-ready and no talk has happened. The findings below are empty until the
-maker brings notes: nothing is filled in from guesses.
+Front R-002 of the [Discovery](../roadmap.md). On 2026-12-22 the questions
+are ready and nobody has answered. The findings below are empty until
+answers come: nothing is filled in from guesses.
 
-The maker names the people and conducts the talks. The agent prepares the
-script and writes the synthesis from the notes (D-018). The maker reads
-the questions aloud from a Portuguese text kept outside this repository,
-which is in English (D-016). This page holds the same questions.
+Everyone answers in writing, in a Google Forms that the maker shares. The
+maker chooses the people. The agent prepares the form and writes the
+synthesis from the answers (D-028). The form is in Portuguese and lives in
+the maker's Google account; this page, in English like the repository
+(D-016), holds the same questions.
 
-## What the talks must answer
+## What the interviews must answer
 
-The talks serve question 1 of the [goals](../goals.md#the-target): which
+The interviews serve question 1 of the [goals](../goals.md#the-target): which
 concrete pain of the first user Mythotheca solves better than today's
 tools. They also test choices that no user has confirmed yet.
 
@@ -22,7 +23,7 @@ tools. They also test choices that no user has confirmed yet.
 | People lose content when a service changes or closes ([the problem](../goals.md#the-problem)) | Someone tells a loss, or gave up a move because of what would stay behind | Nobody does, even when asked directly |
 | Playing in person with a poor network is common ([the hypotheses](../goals.md#the-principles)) | Someone changed how they prepare or play because of it | People who play in person never had to |
 
-Five to ten talks show which problems exist and why. They do not show how
+Five to ten answers show which problems exist and why. They do not show how
 common a problem is, so the synthesis gives no percentages. A test that
 falls is a question for the maker, with options, and changes no decision
 by itself.
@@ -41,115 +42,104 @@ and someone who uses only paper and PDF. Most will be from the Brazilian
 scene; at least one also publishes or plays outside it. No more than two
 are close to the maker, since friends tend to agree. Everyone is an adult.
 
-## The script
+## The form
 
-A talk takes 45 minutes. It asks for episodes that happened, and keeps
-opinions about a future product out. The maker names Mythotheca only at
-the end, so that nobody answers to please.
+It takes about 20 minutes, and 19 questions for most people. It asks for
+episodes that happened, and keeps opinions about a future product out. Its
+first page says that the research serves a free project and does not name
+Mythotheca, so that nobody answers to please. Only the authorisation and
+the profile are required.
 
-### Opening, 3 minutes
+### 1. Authorisation
 
-The maker says who they are and that no answer is right or wrong. They
-say what the notes are for, that the notes carry no name, that an AI tool
-helps to summarise them, and that a summary without names becomes public.
-The notes are deleted when the Discovery ends. The person may skip a
-question, stop, or withdraw later through the same contact. Two questions
-follow, and the answers go in the notes:
+The first page says who is asking and what the answers are for. It says
+that Google Forms collects them, that no name is asked, that an AI tool
+helps to summarise them and that a summary without names becomes public.
+The answers are deleted when the Discovery ends. The person may skip a
+question, or withdraw later through the contact that sent the link.
 
-- May I take notes for this purpose?
-- May I quote a sentence of yours, without your name?
+- Are you 18 or older, and do you authorise the use of your answers? A
+  "no" sends the form with nothing else asked.
 
-Without the first yes, the talk goes on without notes and stays out of
-the research. No audio is recorded.
+### 2. The person and RPGs
 
-### Warm-up, 5 minutes
-
+- May I quote a sentence of yours, without saying who wrote it? No answer
+  counts as no.
 - How did RPGs enter your life, and what do you do with them today?
-- When was the last session you took part in? Which system was it, and
-  was it in person or online?
+- Which systems do you play or use most today?
+- Was the last session you took part in played in person, online or both?
+- What takes most of your time in RPGs: running games, writing or
+  publishing, organising, or only playing? The answer picks the next page.
 
-### The main story, 17 minutes
+### 3. The page of the profile
 
-Only the block of the person's profile. The first three questions are the
-essential ones.
+Someone who only plays skips this page.
 
-| | Game master | Author or publisher | Organiser |
+| | Game master | Author, translator or publisher | Organiser |
 | --- | --- | --- | --- |
-| 1 | Tell me how you prepared the last session you ran, from the start until you played. | Tell me the story of the last thing you published or shared, from the first draft until someone played it. | Tell me about the last event or season you organised, from the planning to the end. |
-| 2 | In that session, or another recent one, when did you have to stop the game to look for something or solve something? | What did you have to do more than once along the way? | How did the material reach those who ran and those who played? Who keeps it today? |
-| 3 | Where is the material of your campaign today? How did it end up there? | Tell me about the last time you corrected something already published. How did the correction reach those who had it? | Tell me about a time when someone left or a platform changed. What happened to what was there? |
-| 4 | Tell me about the last time you changed tools. What came with you and what stayed behind? | Has anyone translated or adapted something of yours? How did it go? | When did you last have to step into a conflict or act on a content? What did you do? |
-| 5 | When did you last use an adventure or a creature made by someone else? What did you change in it? | How did you decide what others may do with your material? | When did you last exchange material with another community? How did it go? |
-| 6 | How was the network the last time you played in person? What did you do because of it? | Where do you distribute today? Tell me about a time it went well and a time it went badly. | Who looks after the tools, and what does it cost in time and money? |
+| 1 | Tell how you prepared the last session you ran, from the start until you played. | Tell the story of the last thing you published or shared, from the first draft until someone played it. | Tell about the last event or season you organised, from the planning to the end. |
+| 2 | Tell about a recent time you had to stop the game to look for something or solve something. | Tell about the last time you corrected something already published. | How did the material reach those who ran and those who played? Who keeps it today? |
+| 3 | Where is the material of your campaign today, and how did it end up there? | Has anyone translated or adapted something of yours? How did it go? | Tell about a time when someone left or a platform changed. What happened to what was there? |
+| 4 | When did you last use an adventure or a creature made by someone else? What did you change in it? | How did you decide what others may do with your material? | Tell about the last time you had to step into a conflict or act on a content. What did you do? |
+| 5 | How was the network the last time you played in person? What did you do because of it? | Where do you distribute today? Tell about a time it went well and a time it went badly. | Who looks after the tools, and what does it cost in time and money? |
 
-To go deeper into any answer: what happened next, when was it, what did
-you use at that moment, how much time or money did it cost, can you give
-me an example?
+The help under a question asks for what an interviewer would: when it
+was, what the person used, how long it took, what happened next.
 
-### The best and the worst moment, 8 minutes
+### 4. The best and the worst moment
 
-1. Tell me about a time when a tool or a material helped your table, your
+1. Tell about a time when a tool or a material helped your table, your
    text or your event a lot.
-2. Now a time when one got in the way. What did you do?
+2. Now tell about a time when one got in the way.
 3. Have you ever lost, or almost lost, a sheet, a campaign, a book or a
    text? If so, how was it?
 
-### What weighs most, 5 minutes
+### 5. What weighs most
 
-1. Of all you told me, what cost you the most time, money or will to play?
-2. What have you tried to solve it? Did you pay for anything?
-3. What happens if it stays as it is?
+1. Of all you told, what cost the most time, money or will to play? What
+   have you tried, and did you pay for anything?
+2. When did it last happen: in the last month, in the last 12 months,
+   longer ago?
+3. What did it cost: time, money, a session, material, the will to go on,
+   nothing important?
+4. What should I have asked and did not?
+5. May I write to you with a question? If so, leave a contact, or a code
+   of your own to ask for your answers to be deleted.
 
-### Closing, 5 minutes
+Questions 2 and 3 give the date and the cost that the tests above need.
 
-1. What should I have asked and did not?
-2. Who else should I hear, preferably someone who plays in a different way?
+## The answers
 
-The maker may then describe the project in one sentence. The reaction is
-noted apart: praise for an idea does not prove a problem.
+They stay in the maker's Google account. The maker downloads them, takes
+out the column of the contact and hands the rest to the agent. They never
+enter this repository: only the synthesis does. Each answer gets a code
+(E01, E02) by order of arrival. The maker deletes the form and its answers
+when the Discovery ends.
 
-### What the maker avoids
+When someone withdraws, the maker deletes the answer, and the next change
+takes that part out of the synthesis. The history of Git keeps the older
+summary, which names nobody.
 
-No question about the future ("would you use"), none that carries its
-answer ("it is bad to depend on a site, right?"), and none about habits in
-general. When an answer comes in general terms, ask for the last time it
-happened. After a question, wait about five seconds.
-
-## The notes of a talk
-
-The maker fills one sheet on the same day, under a code (E01, E02). The
-list that ties codes to names stays with the maker, outside the project.
-The notes stay out of this repository too; only the synthesis enters it.
-The maker deletes the list and the notes when the Discovery ends.
-
-The sheet holds the date, the profile, the two answers about consent, the
-systems, whether the person plays in person or online, the tools and where
-the material is. It also holds what weighed most, what surprised the maker
-and, apart, the reaction to the project. Each problem has a line: what
-happened, when, what the person did and what it cost.
-
-When someone withdraws, the maker deletes the notes and the code, and the
-next change takes that part out of the synthesis. The history of Git keeps
-the older summary, which names nobody.
-
-## From the notes to the synthesis
+## From the answers to the synthesis
 
 1. A pain counts when the person told an episode with a date and a cost.
    An opinion without an episode goes in a list of its own.
 2. Two episodes are the same pain when the same thing failed at the same
    step of the work, whatever the tool. Otherwise the pain is new.
-3. Each pain cites the codes of the talks that told it. A sentence is
+3. Each pain cites the codes of the answers that told it. A sentence is
    quoted only with permission. A detail that could reveal the person is
    left out.
 4. What contradicts a hypothesis comes first in the findings.
+5. Answers from people who only play enter the list of pains and do not
+   count in the tests of the first user.
 
-The talks stop when at least five are done, the three profiles were heard
-and the last three brought no new pain. If the tenth still brings one, the
-page says so and the maker decides whether to go on.
+The front stops when at least five people answered, the three profiles
+were heard and the last three answers brought no new pain. If the tenth
+still brings one, the page says so and the maker decides whether to go on.
 
 ## Findings
 
-None yet. No talk has happened.
+None yet. Nobody has answered.
 
 ## Sources
 
@@ -161,12 +151,13 @@ address is missing from all four (see the log).
 | --- | --- | --- | --- | --- | --- | --- |
 | [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | GOV.UK Service Manual | 2017-02-21 | 2026-12-22 | Official primary | Gap | A discussion guide with an introduction, starter and follow-up questions; open and neutral questions; "stories and real examples"; 30 minutes to 2 hours; informed consent |
 | [The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/) | Maria Rosala, Nielsen Norman Group | 2020-01-26 | 2026-12-22 | Reliable secondary | Gap | Asking for one specific time, the good one first and then the bad one. Its limits: memory fails, and people recall extreme events more than typical ones |
-| [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) | Maria Rosala and Kara Pernice, Nielsen Norman Group | 2023-09-17, reviewed 2026-07-15 | 2026-12-22 | Reliable secondary | Gap | Asking about a specific event to jog the memory; starting easy; testing the guide in the first talk. Its limits: people may answer to look good, and leading questions spoil the answers |
+| [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) | Maria Rosala and Kara Pernice, Nielsen Norman Group | 2023-09-17, reviewed 2026-07-15 | 2026-12-22 | Reliable secondary | Gap | Asking about a specific event to jog the memory; starting easy; testing the guide with the first person. Its limits: people may answer to look good, and leading questions spoil the answers |
 | [Law 13.709 of 2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm) | Presidency of Brazil | 2018-08-14 | 2026-12-22 | Official primary | Gap | Article 5, XII; article 6, I and III; article 8, paragraphs 2, 4 and 5; article 9, I, II and IV: consent is informed and for a stated purpose, its proof falls on who collects, a generic one is void, it can be withdrawn at any time, only the data needed is kept, and the person knows for how long and whom to contact |
 
-The rest of the script is a proposal of this project: the split by
-profile, the wording of the questions, the five seconds of silence, the
-thresholds of the tests and the rule for a new pain (D-027, assumed). This
+The sources are about talks, and the form keeps from them what works in
+writing. The rest is a proposal of this project: the split by profile, the
+wording of the questions, the thresholds of the tests and the rule for a
+new pain (D-027, assumed). This
 page is not legal advice; front R-006 holds the questions for a lawyer.
 
 ## Log
@@ -174,6 +165,9 @@ page is not legal advice; front R-006 holds the questions for a lawyer.
 - 2026-12-22. Searches: "GOV.UK service manual user research in-depth
   interviews", "Nielsen Norman Group critical incident technique" and
   "LGPD Lei 13.709 consentimento".
+- Limit: nobody can ask "what happened next" while a person writes, so a
+  form gets less detail than a talk. The help of each question and the
+  optional contact make up for part of it.
 - Limit: the critical incident questions favour extreme events. The
   question on the last session prepared balances them with an ordinary one.
 - Gap: the archived addresses. The Internet Archive could not be reached

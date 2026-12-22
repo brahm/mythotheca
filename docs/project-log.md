@@ -287,26 +287,40 @@ frontier profile does not read docs/guided.md.
 
 ### D-027: how the interviews run (2026-12-22)
 
-Decision. A talk takes 45 minutes, with adults only and no audio. The
-notes carry a code, stay outside the repository and are deleted when the
-Discovery ends. The first five talks are three game masters, one author
+Decision. Only adults answer, in about 20 minutes, and the form asks for
+no name. The answers stay outside the repository and are deleted when the
+Discovery ends. The first five people are three game masters, one author
 and one organiser. The thresholds that test D-009 and D-010 are written
-before the first talk.
+before the first answer.
 
-Why. Assumed by the agent: D-018 says who conducts the talks and nothing
-about how. Notes without names keep the least personal data. A threshold
-written after the answers would confirm whatever was heard.
+Why. Assumed by the agent: D-018 and then D-028 say who does what, and
+nothing about how. Answers without names keep the least personal data. A
+threshold written after the answers would confirm whatever was heard.
 
-What followed. The script of [interviews.md](research/interviews.md). The
-first talk also tests the script, which may change after it.
+What followed. The questions of [interviews.md](research/interviews.md).
+
+### D-028: the interviews are a form (2026-12-22)
+
+Decision. Everyone answers in writing, in a form that the maker shares.
+It replaces D-018, in which the maker conducted the talks.
+
+Why. The maker asked, on 2026-12-22, for a Google Forms to share with the
+interviewees, with every interview done through it.
+
+What followed. The script written for talks became a form with fewer
+questions. Nobody can ask what happened next while the person writes, so
+the prompts are in the help of each question, and a last question asks
+for a contact. Written answers tend to be shorter; the synthesis says when
+an episode came without its date or its cost.
 
 ## What changed direction, and what it cost
 
-None yet.
+2026-12-22: the interviews went from talks to a written form (D-028). The
+script for talks was rewritten the same day, before anyone was invited.
 
 ## Where the project stands, and what comes next
 
-2026-12-22: phase P1, the Discovery, has started with the script of
+2026-12-22: phase P1, the Discovery, has started with the form of
 the interviews (R-002). The other fronts up to R-007 run in parallel, and
 then R-008, each reviewed by the maker when it ends.
 
