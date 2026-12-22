@@ -244,7 +244,7 @@ Decision. A phase `Security audit` runs before the first public instance with re
 
 Why. Assumed by the agent: the kit asks for one before each milestone critical for security, and a federated server exposed to the internet is one.
 
-What followed. It enters the roadmap in P2.
+What followed. It enters the roadmap in P2. The maker confirmed it on 2026-12-22.
 
 ### D-023: ponytail level full (2026-12-08)
 
@@ -252,7 +252,10 @@ Decision. The code is written at level full.
 
 Why. Assumed by the agent: the kit's default, and the maker named no other.
 
-What followed. None yet; there is no code.
+What followed. On 2026-12-22 the maker asked for the middle level. The
+kit has three levels, lite, full and ultra, and full is the middle one,
+so the level stays. The line of AGENTS.md no longer calls it the
+strictest. There is no code yet.
 
 ### D-024: the principles (2026-12-08)
 
@@ -268,7 +271,7 @@ Decision. No technology of the product is chosen before phase P2.
 
 Why. Assumed by the agent: the first prompt forbade an irreversible choice of technology without alternatives, and the MVP is not chosen.
 
-What followed. `scripts/check-all.sh` has no check of a language yet.
+What followed. `scripts/check-all.sh` has no check of a language yet. The maker confirmed it on 2026-12-22.
 
 ### D-026: the frontier profile (2026-12-12)
 
@@ -281,7 +284,7 @@ the frontier profile for it.
 
 What followed. The maker can go back to `guided` with one line in
 docs/kit.toml, for a weaker model or when steps are being skipped.
-D-023 (ponytail level full) stays in force through a line of the
+The maker confirmed it on 2026-12-22. D-023 (ponytail level full) stays in force through a line of the
 `project` block of AGENTS.md, since 2.0 has no level setting and the
 frontier profile does not read docs/guided.md.
 
