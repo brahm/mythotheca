@@ -156,8 +156,9 @@ These are deductions of this page, and no source states them.
 - Money ran out before a complete product existed. Two campaigns that
   brought no money, a first licence that was lost and a second product on
   one device point to it. No source shows the accounts of the company.
-- The product was wide before it was deep. Seven modules started
-  together, and users kept finding faults in the basic ones.
+- The product was wide before it was deep. The app of 2016
+  presented seven modules, one of them still in development [S12] [S29].
+  Users kept finding faults in the basic ones.
 - The end of the first licence cost more than a partner. The rules
   content had to be changed from D&D to Pathfinder. The date planned with
   the campaign, April 2015, became August, for the iPad alone.
@@ -192,9 +193,9 @@ Each lesson is a proposal. The last column names who takes it up.
 
 Free software answers part of this and not all of it. The code of a dead
 project can be hosted by someone else, which Playbook did not allow.
-Content bought from a publisher keeps its own licence (D-004), and a small
-instance can vanish as fast as a company. The last lesson exists for that
-reason.
+Content bought from a publisher keeps its own licence
+([boundary 6](../architecture.md#the-boundaries)), and a small instance
+can vanish as fast as a company. The last lesson exists for that reason.
 
 ### Questions this opens
 
