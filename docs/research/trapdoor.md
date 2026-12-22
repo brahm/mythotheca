@@ -44,7 +44,7 @@ point to the [catalogue](#catalogue-of-sources).
 | September 2014 | The beta begins | [S01] |
 | 30 October 2014 | Trapdoor announces that the work with Wizards is over. The beta stops on 31 October. Wizards says that it ended the relationship | [S04] [S05] |
 | 5 December 2014 | Kickstarter of Morningstar for the Pathfinder rules, with a goal of US$ 425,000 | [S06] [S07] |
-| 4 January 2015 | The campaign ends with nearly US$ 75,000 from more than 1,200 backers, and is not funded | [S06] [S08] |
+| 4 January 2015 | The campaign ends with US$ 74,158 from more than 1,200 backers, 17% of the goal, and is not funded | [S36] [S08] [S31] |
 | 25 August 2015 | Playbook for the PRD, the open rules of Pathfinder, comes out for iPad only | [S09] |
 | 11 April 2016 | Trapdoor and Paizo announce a licence for an official Pathfinder version | [S10] |
 | By 6 August 2016 | The licensed Playbook for Pathfinder is on sale, by subscription | [S11] [S12] |
@@ -82,7 +82,7 @@ means that only the company speaks of it.
 - In 2015 the app was free. Characters above level 4 needed two packs of
   US$ 12 each, and the store page did not say so [S18].
 - In 2016 a subscription replaced the packs, at US$ 1.99 a month or
-  US$ 19.99 a year. Those who had bought packs got the money back as gift
+  US$ 19.99 a year [S12] [S34]. Those who had bought packs got the money back as gift
   cards [S19].
 - An adventure was bought apart: The Dragon's Demand cost US$ 17.99 [S12].
 - Without a subscription a player could see and print characters, but
@@ -155,21 +155,21 @@ These are deductions of this page, and no source states them.
 
 - Money ran out before a complete product existed. Two campaigns that
   brought no money, a first licence that was lost and a second product on
-  one device point to it. The books of the company were never public.
+  one device point to it. No source shows the accounts of the company.
 - The product was wide before it was deep. Seven modules started
   together, and users kept finding faults in the basic ones.
 - The end of the first licence cost more than a partner. The rules
   content had to be changed from D&D to Pathfinder. The date planned with
   the campaign, April 2015, became August, for the iPad alone.
-- The loss of editing came from a commercial rule. The app had always
-  tied editing to an active subscription. The closing only made it
+- The loss of editing came from a commercial rule. In 2016 the app
+  already tied editing to an active subscription. The closing made it
   impossible to renew.
 
 ### An account we do not rely on
 
 David Flor, who wrote an adventure for Playbook, told another version in
 2017. In it, a person at Wizards worked on the project without telling
-their superiors, and about US$ 600,000 was spent [S27]. He cites an
+their superiors, and about US$ 600,000 was spent [S27]. Flor cites an
 anonymous source. No other source confirms it, so nothing here rests on it.
 
 ## Lessons for Mythotheca
@@ -207,7 +207,7 @@ reason.
 
 Every source below was opened on 2026-12-22, by the way described in
 [the log](#log). No archived address is recorded, because the Internet
-Archive could not be opened. "No date" means that the page shows none.
+Archive could not be reached. "No date" means that the page shows none.
 
 | Code | Source | Author and date | Kind |
 | --- | --- | --- | --- |
@@ -246,12 +246,35 @@ Archive could not be opened. "No date" means that the page shows none.
 | S33 | [Paizo, list of press releases](https://paizo.com/paizo/press/archive) | Paizo, no date per entry | Official primary |
 | S34 | [Paizo forum, call for testers](https://paizo.com/threads/rzs2tp9y) | Rachael Bowen of Trapdoor and several users, no date | Official primary and user accounts |
 | S35 | [Diehard GameFan, The Dragon's Demand in Playbook](https://diehardgamefan.com/?p=175797) | Press release of Trapdoor, no date | Official primary, by a copy |
+| S36 | [Kicktraq, chart of the campaign](https://www.kicktraq.com/projects/trapdoortech/codename-morningstar/minichart.png) | Kicktraq, last updated 4 January (2015) | Reliable secondary |
 
 ## Log
 
 ### The 19 starting sources
 
-@@START@@
+Fourteen of the nineteen were opened and read. The other five are gaps.
+
+| Starting address | Result |
+| --- | --- |
+| Kickstarter, Codename: Morningstar | Read, with its FAQ: [S06]. The page of updates came back empty |
+| Kicktraq, Codename: Morningstar | The page is closed for maintenance. Its chart opens and gives the final figure: [S36] |
+| Tribality, December 2014 | Read: [S07] |
+| Tribality, August 2015 | Read: [S09] |
+| GeekDad, August 2016 | Read: [S12] |
+| GeekDad, June 2016 | Read: [S28] |
+| Geek Native 53146 | Read: [S29] |
+| Geek Native 49808 | Read: [S30] |
+| Westword | The address the maker gathered fails. The same article opens by its short address: [S01] |
+| Know Direction, April 2016 | Read: [S10] |
+| The Tome Show, Round Table 114 | The page was read: [S32]. The recording was not heard |
+| Paizo, press archive | Read: [S33]. It leads to [S11] |
+| Archiroleros | Read: [S03] |
+| Game Informer | Read: [S02] |
+| [Internet Archive, site of Trapdoor](https://web.archive.org/web/*/http://www.trapdoortechnologies.com/) | Not opened. The archive cannot be reached from the environment of this work |
+| [Internet Archive, support site of Trapdoor](https://web.archive.org/web/*/http://support.trapdoortechnologies.com/) | Not opened, for the same reason. It is the most useful gap: it may say how backup and export worked |
+| [Internet Archive, Kickstarter page](https://web.archive.org/web/*/https://www.kickstarter.com/projects/trapdoortech/codename-morningstar) | Not opened, for the same reason. The live page was read instead |
+| [Playbook on appstor.io](https://playbook-prd.appstor.io/) | Not opened. The site refuses automated visits |
+| [YouTube, JZRsap1TUq0](https://www.youtube.com/watch?v=JZRsap1TUq0) | Not opened. The page refused the visit, and the public lookup of YouTube finds no video at this address |
 
 ### How the pages were read
 
@@ -266,6 +289,9 @@ copies [S14] [S26], and the answers agreed.
 The terms joined the names Trapdoor Technologies, Morningstar,
 DungeonScape, Playbook, Matney and Slingshot Capital Partners with
 closing, export, refund, review, price, Android and Kickstarter.
+A podcast of 14 December 2014 with Matney turned up,
+[Round Table 48](https://thetome.podbean.com/e/round-table-48-codename-morningstar-kickstarter-ii),
+and was not heard.
 
 ### Contradictions, and what this page follows
 
