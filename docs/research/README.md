@@ -7,7 +7,7 @@ and R-007 live in [specs](../specs/README.md).
 
 | Front | Page |
 | --- | --- |
-| R-001 Lessons of Trapdoor Technologies | `trapdoor.md` |
+| R-001 Lessons of Trapdoor Technologies | [trapdoor.md](trapdoor.md) |
 | R-002 Interviews | `interviews.md` |
 | R-004 Federation | `federation.md` |
 | R-005 Today's products and existing formats | `products.md` |
