@@ -18,6 +18,7 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-027 | 2026-12-22 | Interviews: 45 minutes, no audio, adults only, notes under a code and outside the repository; the first five talks are three game masters, one author and one organiser; the thresholds that test D-009 and D-010 are in docs/research/interviews.md | Current (assumed, not contested) |
 | D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current (assumed, not contested) |
 | D-025 | 2026-12-08 | No technology of the product is chosen before phase P2; the Discovery produces documents and registers only | Current (assumed, not contested) |
 | D-024 | 2026-12-08 | The eleven principles of goals.md hold for every phase; changing one is the maker's decision | Current |

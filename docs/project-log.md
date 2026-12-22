@@ -285,15 +285,30 @@ D-023 (ponytail level full) stays in force through a line of the
 `project` block of AGENTS.md, since 2.0 has no level setting and the
 frontier profile does not read docs/guided.md.
 
+### D-027: how the interviews run (2026-12-22)
+
+Decision. A talk takes 45 minutes, with adults only and no audio. The
+notes carry a code and stay outside the repository. The first five talks
+are three game masters, one author and one organiser. The thresholds that
+test D-009 and D-010 are written before the first talk.
+
+Why. Assumed by the agent: D-018 says who conducts the talks and nothing
+about how. Notes without names keep the least personal data. A threshold
+written after the answers would confirm whatever was heard.
+
+What followed. The script of [interviews.md](research/interviews.md). The
+first talk also tests the script, which may change after it.
+
 ## What changed direction, and what it cost
 
 None yet.
 
 ## Where the project stands, and what comes next
 
-2026-12-08: the plan is written and phase P1, the Discovery, has not
-started. Next come its eight fronts, R-001 to R-007 in parallel and then
-R-008, each reviewed by the maker when it ends.
+2026-12-22: phase P1, the Discovery, has started with the interviews
+(R-002) and the lessons of Trapdoor (R-001). The other fronts up to R-007
+follow in parallel, and then R-008, each reviewed by the maker when it
+ends.
 
 ## Keeping this log
 
