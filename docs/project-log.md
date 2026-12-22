@@ -305,10 +305,9 @@ None yet.
 
 ## Where the project stands, and what comes next
 
-2026-12-22: phase P1, the Discovery, has started with the interviews
-(R-002) and the lessons of Trapdoor (R-001). The other fronts up to R-007
-follow in parallel, and then R-008, each reviewed by the maker when it
-ends.
+2026-12-22: phase P1, the Discovery, has started with the script of
+the interviews (R-002). The other fronts up to R-007 run in parallel, and
+then R-008, each reviewed by the maker when it ends.
 
 ## Keeping this log
 

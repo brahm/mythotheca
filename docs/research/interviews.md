@@ -151,15 +151,16 @@ None yet. No talk has happened.
 
 ## Sources
 
-Opened on 2026-12-22 through a reader that returned excerpts of each page,
-from copies it had stored. None was read in full. All are primary for what
-they are cited for: a method by its publisher, and a law.
+Each was opened on 2026-12-22 through a reader that returned excerpts from
+a stored copy, so none was read in full. The excerpts hold the points in
+the last column and nothing more is claimed from them. The archived
+address is missing from all three (see the log).
 
-| Source | Author and date | Used for |
-| --- | --- | --- |
-| [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | GOV.UK Service Manual, 2017-02-21 | A discussion guide with an introduction, starter and follow-up questions; open and neutral questions; "stories and real examples"; 30 minutes to 2 hours; informed consent |
-| [The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/) | Maria Rosala, Nielsen Norman Group, 2020-01-26 | Asking for one specific time, the good one first and then the bad one. Its limits: memory fails, and people recall extreme events more than typical ones |
-| [Law 13.709 of 2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm) | Presidency of Brazil, 2018-08-14 | Articles 5, 6 and 8: consent is informed and for a stated purpose, a generic one is void, it can be withdrawn at any time, and only the data needed is kept |
+| Source | Author | Published | Accessed | Kind | Archived | Used for |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | GOV.UK Service Manual | 2017-02-21 | 2026-12-22, excerpts | Official primary | Gap | A discussion guide with an introduction, starter and follow-up questions; open and neutral questions; "stories and real examples"; 30 minutes to 2 hours; informed consent |
+| [The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/) | Maria Rosala, Nielsen Norman Group | 2020-01-26 | 2026-12-22, excerpts | Reliable secondary | Gap | Asking for one specific time, the good one first and then the bad one. Its limits: memory fails, and people recall extreme events more than typical ones |
+| [Law 13.709 of 2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm) | Presidency of Brazil | 2018-08-14 | 2026-12-22, excerpts | Official primary | Gap | Article 5, XII; article 6, I and III; article 8, paragraphs 4 and 5: consent is informed and for a stated purpose, a generic one is void, it can be withdrawn at any time, and only the data needed is kept |
 
 The rest of the script is a proposal of this project: the split by
 profile, the wording of the questions, the five seconds of silence, the
@@ -175,3 +176,6 @@ page is not legal advice; front R-006 holds the questions for a lawyer.
   not cited.
 - Limit: the critical incident questions favour extreme events. The
   question on the last session prepared balances them with an ordinary one.
+- Gap: the archived addresses. The Internet Archive could not be reached
+  from the agent's environment on 2026-12-22. The full reading of the
+  three sources is also missing. Both are due before R-002 is done.
