@@ -100,8 +100,8 @@ are in Brazilian Portuguese.
   [docs/research/README.md](docs/research/README.md): only a source you
   opened and read counts, and no screenshot, video or archived page of
   a third party enters the repository.
-- Code is written at ponytail level full (D-023): rule 8 at its
-  strictest, and a subagent gets rule 8 in its brief, since no hook
-  passes it on.
+- Code is written at ponytail level full (D-023), the middle of the
+  three levels (lite, full, ultra) in docs/guided.md, and a subagent
+  gets rule 8 in its brief, since no hook passes it on.
 
 <!-- project end -->
