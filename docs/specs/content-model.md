@@ -237,7 +237,8 @@ The licences were read in full, and ask for more than a name at the end:
   not go out under CC BY [S14].
 
 So one chapter can hold parts under different rights. This reading is not
-legal advice, and front R-006 still checks both licences (D-012).
+legal advice. Front R-006 [checked both
+licences](../research/licensing.md#the-licences-of-the-reference-systems) (D-012).
 
 ## The choices and their alternatives
 
