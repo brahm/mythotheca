@@ -889,6 +889,46 @@ replace the licences of an adventure
 ([the log of the model](specs/content-model.md#log)). D-035 stays as it is.
 R-006 takes its reach to the lawyer.
 
+### D-037: an application acts for a person (2026-12-30)
+
+Decision. An outside application acts for the person who authorised it. It
+never has more access than that person, only in the campaigns and contents
+they chose, and the person can take it back at any time. Assumed.
+
+Why. Principle 9 of the goals asks for the least access. One rule of access
+serves the person and their applications, and a secret part stays secret
+for the application of a player.
+
+What followed. A tool for a whole table depends on the permission of one
+person ([the sketch](specs/integration-contracts.md#permission)).
+
+### D-038: applications propose, people decide (2026-12-30)
+
+Decision. Only a person, in the pages of the instance, edits directly, gives
+permission, approves a proposal and publishes. An application proposes, an
+official product included. A person can approve some of the changes.
+Assumed.
+
+Why. It is boundary 4 of the architecture, applied to every application on
+the same terms (D-006). An application that could approve would approve
+itself.
+
+What followed. A fight in another tool does not update Mythotheca live, and
+a separate editor can only propose. The page asks the maker whether to keep
+it so.
+
+### D-039: no central registry of applications (2026-12-30)
+
+Decision. An application asks for access on each instance, with no central
+registry and no approval by the project. The administrator of an instance
+can block it. Assumed.
+
+Why. No instance depends on a central authority (D-011), and no tool waits
+for the founder.
+
+What followed. A person judges an application they do not know. The page of
+permission shows its address and warns when it is new to the instance.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The
@@ -899,7 +939,8 @@ script for talks was rewritten the same day, before anyone was invited.
 2026-12-30: phase P1, the Discovery, is in progress. The lessons of
 Trapdoor (R-001), the interviews (R-002) and the content model (R-003) are
 done. The fronts R-004 to R-007 run in parallel, and then R-008,
-each reviewed by the maker when it ends.
+each reviewed by the maker when it ends. The sketch of the integration
+contracts (R-007) is written and waits for that review.
 
 ## Keeping this log
 

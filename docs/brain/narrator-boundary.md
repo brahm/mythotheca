@@ -3,7 +3,7 @@
 > Mythotheca Narrator is a separate, commercial project; the Core must work fully without it and gives it no interface that others cannot use (D-005, D-006).
 
 Tags: narrator, boundary, licensing
-Updated: 2026-12-08
+Updated: 2026-12-30
 
 ## What we know
 
@@ -17,8 +17,10 @@ What the Core keeps is written as checkable rules in
 [architecture.md](../architecture.md#the-boundaries), rules 1 to 4.
 
 The roadmap of the Core is its own. The Narrator sets no scope of the
-Core; the integration contracts of R-007 are shared with it for review,
-as with any third party.
+Core. By [the sketch of the contracts](../specs/integration-contracts.md)
+(R-007) it is an application like any other. It reads what a person allowed
+and proposes changes that a person approves (D-037, D-038). The sketch is to be
+shared with it for review, as with any third party.
 
 A separate repository or an API does not by itself make the Narrator
 legally independent of an AGPL work. This is a question for a lawyer,
