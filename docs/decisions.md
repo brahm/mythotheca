@@ -18,6 +18,7 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-037 | 2026-12-30 | In R-004, eight use cases of open content (find, bring, update, verify, derive, survive a closing, withdraw, refuse) are the priority of federation; private campaigns shared between instances stay an open problem beside R-015 | Current (assumed, not contested) |
 | D-036 | 2026-12-30 | Fair use, and its equivalent in the law of each country, is considered where it applies to questions of several licences; R-006 takes it to the lawyer | Current |
 | D-035 | 2026-12-30 | The example stories the project writes are under CC BY 4.0; the code stays under AGPL-3.0-or-later (D-004), and each author chooses the licence of their own content | Current |
 | D-034 | 2026-12-30 | The system under ORC that tests the content model with the SRD 5.1 (D-012) is Basic Roleplaying; the experiment of R-003 is approved and stays on the branch prototype/content-model | Current |

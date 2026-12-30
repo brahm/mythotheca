@@ -889,6 +889,19 @@ replace the licences of an adventure
 ([the log of the model](specs/content-model.md#log)). D-035 stays as it is.
 R-006 takes its reach to the lawyer.
 
+### D-037: the use cases of federation (2026-12-30, assumed)
+
+Decision. Eight use cases of open content are the priority of front R-004:
+find, bring, update, verify, derive, survive a closing, withdraw and refuse.
+A private campaign shared between instances stays an open problem.
+
+Why. The stopping rule of the front speaks of priority use cases, and no
+record listed them. These come from the goals, the content model and the
+lessons of Trapdoor, inside the limit of D-011.
+
+What followed. The [comparison](research/federation.md) of the standards is
+made against them. The maker confirms or changes the list.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The
