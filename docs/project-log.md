@@ -698,6 +698,49 @@ the virtual tabletop into the MVP.
 
 What followed. The row of R-008 names the option to compare.
 
+### D-030: a variant is a content of its own (2026-12-30, assumed)
+
+Decision. A translation, an adaptation or a conversion to another system is
+stored whole, with its own identifier, versions and licence, and a link to
+the exact version it came from.
+
+Why. Each has its own author and terms, and must open when the original is
+gone.
+
+What followed. A chapter for two systems is two contents, so a correction
+of the story is made twice ([the model](specs/content-model.md#variants)).
+
+### D-031: a campaign stays on its version (2026-12-30, assumed)
+
+Decision. A campaign keeps its changes apart from the version it uses, and
+a newer version enters only when a person accepts it.
+
+Why. Nothing should change under a game master in the middle of a campaign.
+
+What followed. The campaign keeps a copy of each version it uses, and a
+clash of edits waits for a person.
+
+### D-032: rights per part (2026-12-30, assumed)
+
+Decision. Rights and credits are kept per part of a content, and a part
+without its own follows what contains it.
+
+Why. By the explanations of the ORC licence, a stat block is licensed while
+names and lore are normally reserved, so one work mixes both.
+
+What followed. R-006 still checks the licences (D-012).
+
+### D-033: the session does not write to the campaign (2026-12-30, assumed)
+
+Decision. The session state is kept until a person clears it, and changes
+the campaign only by an action of a person.
+
+Why. A session can stop halfway, and a mistake during play should not
+change what was prepared.
+
+What followed. The game master takes one more step to keep what should
+last.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The
