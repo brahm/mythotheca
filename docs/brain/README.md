@@ -102,6 +102,6 @@ note was last made true.
 | Note | Summary | Tags | Updated |
 | --- | --- | --- | --- |
 | [Glossary](glossary.md) | The words of Mythotheca: what each means here, and the word not to use for it. | vocabulary | 2026-12-30 |
-| [Narrator boundary](narrator-boundary.md) | Mythotheca Narrator is a separate, commercial project; the Core must work fully without it and gives it no interface that others cannot use (D-005, D-006). | narrator, boundary, licensing | 2026-12-08 |
+| [Narrator boundary](narrator-boundary.md) | Mythotheca Narrator is a separate, commercial project; the Core must work fully without it and gives it no interface that others cannot use (D-005, D-006). | narrator, boundary, licensing | 2026-12-30 |
 | [Trapdoor Technologies](trapdoor-technologies.md) | The company whose RPG tools inspired Mythotheca. Codename: Morningstar became DungeonScape for D&D 5e in 2014, then Playbook for Pathfinder. The owner closed the company on 19 October 2016, and the characters of users became read-only. The checked history and the lessons are in the page of R-001. | reference, history, trapdoor | 2026-12-22 |
 <!-- brain:index end -->

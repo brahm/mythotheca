@@ -3,7 +3,7 @@
 > Mythotheca Narrator is a separate, commercial project; the Core must work fully without it and gives it no interface that others cannot use (D-005, D-006).
 
 Tags: narrator, boundary, licensing
-Updated: 2026-12-08
+Updated: 2026-12-30
 
 ## What we know
 
@@ -22,7 +22,8 @@ as with any third party.
 
 A separate repository or an API does not by itself make the Narrator
 legally independent of an AGPL work. This is a question for a lawyer,
-written in R-006 and answered by nobody in this project.
+written as Q1 and Q2 of [the page of R-006](../research/licensing.md#questions-for-a-lawyer)
+and answered by nobody in this project.
 
 Prices and the economics of the Narrator are out of this repository
 (R-019, R-020).
