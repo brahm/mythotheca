@@ -46,6 +46,48 @@ kit 2.0.
 
 ### 2026-12-30
 
+#### Added: a candidate model for adventures, monsters and campaigns (#12)
+
+_Requested by **Brahm** · [project thread](https://claude.ai/code/project/chan_01NUdSKNrXBXPVX29R66fFRD?thread=cmsg_01NUdSKNrXBXPVX29R66fFRDBoknb1yU9edNfTsvdcRQmr)_
+
+##### What this changes
+
+`docs/specs/content-model.md` proposes how Mythotheca represents an adventure and a bestiary of any system. It keeps apart the content, its fixed versions, its variants, what a campaign changed and what is true during a session. One chapter and one wolf fit it in the SRD 5.1 and in Basic Roleplaying, with no exception for either. It has 17 acceptance criteria. Both MVP options of D-029 need the same first four layers, and only the session state separates them.
+
+##### Inventory rows and decisions
+
+R-003, now `Done`. It follows D-007, D-012, D-013 and D-025: no technology is chosen, and the code of the experiment stays out of `main`, on the branch `prototype/content-model`. The maker approved the experiment and chose the two systems (D-034).
+
+##### Decisions assumed
+
+None left open. The maker confirmed these four on 2026-12-30:
+
+- D-030: a translation, an adaptation or a conversion is a content of its own, stored whole.
+- D-031: a campaign stays on its version until a person accepts a newer one.
+- D-032: rights and credits are kept per part.
+- D-033: the session changes the campaign only by an action of a person.
+
+##### How it was tested
+
+`scripts/check-all.sh` passes, with warnings only. `reuse` is not installed here, so the CI runs the licence check. The script of the experiment checks AC-1 to AC-14, AC-16 and the page of AC-15 on both systems, and all pass. Nine breaks made on purpose in the model were caught. The first draft needed five corrections, listed in the page. `docs/parity/R-003.md` holds the check of the front.
+
+##### Risk of merging
+
+A revert undoes it. It changes documents and registers only.
+
+##### Left undone
+
+AC-17 and the rest of AC-15 need a program. R-006 still checks the two licences, and two questions for it are in the log of the page.
+
+##### Records updated
+
+- [x] Inventory rows (the phase does not change)
+- [x] `docs/backlog/deferred.tsv` (no new row)
+- [x] The title, one change in plain words
+- [x] This description
+- [x] `docs/decisions.md`: D-030 to D-034
+- [x] `docs/lessons.md`: nothing to add
+
 #### Added: what 19 people told in the interviews of the Discovery (#11)
 
 _Requested by **Brahm** · [project
@@ -818,6 +860,34 @@ percentages, and has no armour class or challenge rating.
 
 What followed. The [experiment](specs/content-model.md#the-experiment)
 passed on both systems and corrected five points of the draft.
+
+### D-035: example stories under CC BY 4.0 (2026-12-30)
+
+Decision. The example stories the project writes are under CC BY 4.0. The
+code stays under AGPL-3.0-or-later, and each author chooses the licence of
+their own content.
+
+Why. The AGPL asks for the whole work under its terms, and the ORC licence
+allows no other terms on the rules. Someone who adapts a story under the
+AGPL with rules under ORC could not meet both. CC BY 4.0 showed no conflict
+with either system of the test.
+
+What followed. Adaptations of these stories may be closed. The story of the
+[experiment](specs/content-model.md#the-experiment) changed licence. The
+first example that enters `main` brings its entry in `REUSE.toml` and the
+text of the licence.
+
+### D-036: fair use where it applies (2026-12-30)
+
+Decision. Fair use, and its equivalent in the law of each country, is
+considered where it applies to questions of several licences.
+
+Why. The maker asked for it when the two questions of R-003 were answered.
+
+What followed. By the sources read, it covers short quotes and does not
+replace the licences of an adventure
+([the log of the model](specs/content-model.md#log)). D-035 stays as it is.
+R-006 takes its reach to the lawyer.
 
 ## What changed direction, and what it cost
 
