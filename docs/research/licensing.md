@@ -20,8 +20,9 @@ answers none of the questions in the lawyer's place.
    ([DCO or CLA](#dco-or-cla)).
 4. The three auxiliary licences of D-017 hold, with one gap: CC0 gives no
    patent licence ([the check](#the-auxiliary-licences)).
-5. A search of the web found nobody else using the name Mythotheca. The
-   official registers were not searched, so the name is not cleared
+5. Nobody else uses or asked for the name Mythotheca, on the web and in the
+   Brazilian register. That register has close names in the same classes,
+   such as Mythoverse and Mythos, so the name is not cleared
    ([the search](#the-name)).
 6. The code of conduct and the rules of moderation have a
    [draft](#draft-code-of-conduct).
@@ -164,7 +165,10 @@ This is a first look, and a search by a professional still has to follow.
 | Web: "Mythotheca" | Only this project |
 | Web: "Mythoteca", "Mitoteca", "Mythothek", "Mythothèque", "Mythoteka", "Mitoteka", "Μυθοθήκη" | No product with these names in the results |
 | Web: the name with `.com`, `.org` and `.net` | No site in the results. Nobody checked whether the domains are registered |
-| Registers of INPI (Brazil) and USPTO (United States) | Not searched: this environment cannot open them |
+| INPI (Brazil), option "Radical", all classes: MYTHOTHECA, MYTHOTECA, MITOTECA, MYTHOTEC, MITOTEC | No request and no registration [S45] |
+| INPI, the same option: MYTHO in classes 9, 41 and 42 | 14, 14 and 6 cases, many of them closed [S45] |
+| INPI, the same option: MITO in classes 9, 41 and 42 | 73, 118 and 46 cases, most of them far from games. In class 41 only the first 100 were read [S45] |
+| Register of USPTO (United States) | Not searched: its page asks for a check against automated visits. The names below come from copies of the register |
 | Registers of EUIPO (Europe) and WIPO | Not searched |
 
 ### Names that are near
@@ -175,11 +179,20 @@ This is a first look, and a search by a professional still has to follow.
 | Mythwright | International registration 1837342 of 2024-10-10, classes 9, 41 and 42, for games, publications and online communities [S24] | The same three classes |
 | Mythos | Registered in the United States in 2012, class 9, for game software. The page shows no renewal after 2021 [S25] | The root of the name. Its present state is unknown |
 | Mythic Archive | A tool on Steam since 2021 that prepares and stores content for tabletop RPGs [S26] | Close in meaning: an archive of myths, for the same use |
+| Mythoverse | In force in Brazil, class 41, for a website where people create and show fantasy characters and art [S46] | "Mytho" and an ending, for a service close to this one |
+| Mythos RP | Requested in Brazil on 2026-10-26, class 41, for online games. RP stands for roleplay. Others can still oppose it [S47] | The same public |
+| Mythos and Claude Mythos | Requested in Brazil on 2026-03-27 by Anthropic, classes 9 and 42, for software with AI. Waiting for the exam [S48] | The same classes and a large company |
+| Mythos Media | Requested in Brazil on 2026-12-02, classes 9 and 41 [S45] | The same classes |
 | Mythica | Requested in 2004, abandoned in 2008 [S27] | No obstacle by itself |
 
 Deduction: many names in games begin with "Myth", so that beginning alone
 hardly sets one apart. "Theca" is what makes this one different. The
-nearest in use and meaning are Mythweaver and Mythic Archive.
+nearest in use and meaning are Mythweaver and Mythic Archive, and in Brazil
+Mythoverse and Mythos RP. The examiner looks for close names in the class
+requested [S28], so class 41 looks like the harder one.
+
+This page was written by Claude, a model made by Anthropic, which is the
+holder of one of the requests above. The lawyer should weigh it anew.
 
 ### What the registration asks for
 
@@ -187,8 +200,7 @@ nearest in use and meaning are Mythweaver and Mythic Archive.
   suggests what the product is may be registered. One that describes it
   may not [S28].
 - INPI advises searching the core of the name with the option "Radical"
-  [S29]. For this name, the words to try are MYTHO, MITO, MYTHOTECA,
-  MITOTECA and TECA.
+  [S29], which is how the search above was made.
 - The classes that fit are 9 (programs), 41 (publishing and online games)
   and 42 (software as a service) [S30].
 - The request costs R$ 880 per class with a ready-made description. It
@@ -201,7 +213,8 @@ nearest in use and meaning are Mythweaver and Mythic Archive.
 
 ### Proposal
 
-1. Search the two registers before spending anything on the brand.
+1. Take the list above to a lawyer (Q15), and search the register of the
+   United States by hand, before spending anything on the brand.
 2. Ask for the registration in Brazil, in the maker's name, before the first
    public release. It costs money, so it waits for the maker's yes.
 3. Look at other countries when there are users there.
@@ -338,7 +351,7 @@ instance or release. None is answered here.
 
 | | Question | When |
 | --- | --- | --- |
-| Q15 | Is Mythotheca free to use and register, given Mythweaver, Mythwright and Mythic Archive? In which classes? | Before |
+| Q15 | Is Mythotheca free to use and register, given Mythoverse, Mythos RP, the requests for Mythos, Mythweaver and Mythic Archive? In which classes? | Before |
 | Q16 | How can the product say that it works with a system, without the brand of its publisher causing trouble in Brazil? | Later |
 
 ### Who runs an instance
@@ -361,7 +374,7 @@ intellectual property fits Q1 to Q16, and one of digital law Q17 to Q20.
 | --- | --- | --- |
 | How contributions enter (D-021) | DCO; CLA with a promise; CLA with free choice | DCO, with the holder of D-020 kept |
 | The auxiliary licences (D-017) | Confirm the three; documentation in CC BY 4.0; all under the AGPL | Confirm the three |
-| The brand | Search and register before the release; search only; wait | Search now, and register before the release |
+| The brand | Lawyer's opinion and registration before the release; opinion only; wait | Opinion and registration before the release |
 
 The code of conduct and the model of moderation are drafts. They enter force
 only when the maker opens the project to contributions or opens an instance.
@@ -369,7 +382,8 @@ only when the maker opens the project to contributions or opens an instance.
 ## Catalogue of sources
 
 Opened on 2026-12-30. S01, S03, S04 and S05 were read in the original file:
-S03 and S04 whole, S01 on page 1 and S05 on its first pages. The others were
+S03 and S04 whole, S01 on page 1 and S05 on its first pages. S45 to S48 were
+read on the page of INPI. The others were
 read through a tool that returns a digest with short quotes. No archived address was
 recorded, since the Internet Archive cannot be reached from here.
 
@@ -419,6 +433,10 @@ recorded, since the Internet Archive cannot be reached from here.
 | S42 | [The DSA and the fediverse](https://astrid-online.it/static/upload/2025/2025-02_dsa_fediverse-explainer_final-1.pdf) | Paula Gürtler, CEPS, 2025-02 | Reliable secondary, by a copy |
 | S43 | [DMCA agent directory, FAQ](https://copyright.gov/dmca-directory/faq.html) | U.S. Copyright Office, no date | Official primary |
 | S44 | [Questions about the GNU licences](https://www.gnu.org/licenses/gpl-faq) | Free Software Foundation, no date | Official primary; the end was not read |
+| S45 | [Search of trademarks](https://busca.inpi.gov.br/pePI/jsp/marcas/Pesquisa_classe_basica.jsp) | INPI, state of 2026-12-30 | Official primary |
+| S46 | [Case 501697962, Mythoverse](https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=5265632) | INPI, state of 2026-12-30 | Official primary |
+| S47 | [Case 945675569, Mythos RP](https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=6878912) | INPI, state of 2026-12-30 | Official primary |
+| S48 | [Case 944479170, Mythos](https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=6775412) | INPI, state of 2026-12-30; Claude Mythos is 944480284 and 944480667 in S45 | Official primary |
 
 ## Log
 
@@ -427,8 +445,11 @@ recorded, since the Internet Archive cannot be reached from here.
   on the internet law; Law 15.211; the Digital Services Act and small
   instances; the DMCA agent; the Contributor Covenant 3.0; models of
   trademark policy; the licences of specifications.
-- Gap: the registers of trademarks. INPI and USPTO refused the connection
-  from this environment. EUIPO and WIPO were not tried.
+- The maker allowed the sites of INPI and USPTO on 2026-12-30. INPI answered
+  the searches. Its site warns that an empty result does not mean that the
+  mark can be registered.
+- Gap: the registers of USPTO, EUIPO and WIPO were not searched. The one of
+  USPTO checks for automated visits, and the check was not bypassed.
 - Gap: the text of the Supreme Court. Its site did not answer, so S37 to S39
   tell the decision at second hand. The lawyer should start from the ruling.
 - Gap: the text of the Digital Services Act. The site of the European Union
