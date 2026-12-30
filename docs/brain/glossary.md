@@ -30,6 +30,8 @@ project's prose.
 | Variant | A content derived from an original by someone: an adaptation, a translation | A version | - |
 | Campaign instance | The copy of a content that one campaign changes while the original stays as published | An instance (a server) | - |
 | Session state | What is true at the table now: hit points, initiative, what was revealed | The campaign instance | - |
+| Application | A program outside the instance that acts for a person, official or not ([the contracts](../specs/integration-contracts.md)) | The pages an instance serves | - |
+| Proposal | A set of changes from an application, which waits for a person to approve it | A proposal of this project in a research page | - |
 | VTT | Virtual tabletop: maps, tokens, fog of war; out of the MVP (D-008) | Mythotheca as a whole | - |
 | Trapdoor | Trapdoor Technologies, the historical reference ([note](trapdoor-technologies.md)) | - | - |
 
