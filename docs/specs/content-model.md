@@ -331,7 +331,8 @@ The maker confirmed the four on 2026-12-30.
 
 ## Questions for the maker
 
-None. The maker reviews the front (D-019).
+None. The maker approved the model on 2026-12-30 (D-019). It stays a
+candidate until the choice of the MVP.
 
 ## Sources
 
