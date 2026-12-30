@@ -249,9 +249,9 @@ These are proposals, not findings.
 - Many answers are short. Some costs come without the story behind them.
 - The stopping rule was not met. The last three answers still brought new
   pains: building a world (E17), too many tools (E18) and maps (E19). The
-  front passed the limit of ten, so the maker decides whether to go on.
-  The proposal is to stop: more game masters would add little, and the gap
-  is in authors and organisers.
+  front passed the limit of ten, and the maker chose on 2026-12-30 to
+  stop: more game masters would add little, and the gap is in authors and
+  organisers.
 
 ## Sources
 
@@ -283,8 +283,8 @@ page is not legal advice; front R-006 holds the questions for a lawyer.
 - Limit: the critical incident questions favour extreme events. The
   question on the last session prepared balances them with an ordinary one.
 - Gap: the archived addresses. The Internet Archive could not be reached
-  from the agent's environment on 2026-12-22. They are due before R-002 is
-  done.
+  from the agent's environment on 2026-12-22. The maker accepted on
+  2026-12-30 to close the front without them.
 - 2026-12-30. The maker brought the 19 answers in a file. The agent read
   every column except the contact, which a script left out.
 - Limit: the form asks for a date and a cost only for what weighed most.

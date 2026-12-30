@@ -706,8 +706,8 @@ script for talks was rewritten the same day, before anyone was invited.
 ## Where the project stands, and what comes next
 
 2026-12-30: phase P1, the Discovery, is in progress. The lessons of
-Trapdoor (R-001) are done, and the interviews (R-002) have 19 answers and
-their synthesis, which waits for the maker's review. The fronts R-003 to R-007 run in parallel, and then R-008,
+Trapdoor (R-001) are done, and so are the interviews (R-002), with 19
+answers. The fronts R-003 to R-007 run in parallel, and then R-008,
 each reviewed by the maker when it ends.
 
 ## Keeping this log
