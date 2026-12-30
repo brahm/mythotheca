@@ -18,6 +18,8 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-036 | 2026-12-30 | Fair use, and its equivalent in the law of each country, is considered where it applies to questions of several licences; R-006 takes it to the lawyer | Current |
+| D-035 | 2026-12-30 | The example stories the project writes are under CC BY 4.0; the code stays under AGPL-3.0-or-later (D-004), and each author chooses the licence of their own content | Current |
 | D-034 | 2026-12-30 | The system under ORC that tests the content model with the SRD 5.1 (D-012) is Basic Roleplaying; the experiment of R-003 is approved and stays on the branch prototype/content-model | Current |
 | D-033 | 2026-12-30 | The session state is kept until a person clears it, and changes the campaign only by an action of a person | Current |
 | D-032 | 2026-12-30 | Rights and credits are kept per part of a content, and a part without its own follows what contains it | Current |

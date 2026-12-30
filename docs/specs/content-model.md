@@ -357,6 +357,14 @@ address was recorded.
 | S12 | [SRD 5.1](https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf), page 1 | Wizards of the Coast, no date read | Official primary |
 | S13 | [ORC License](https://www.chaosium.com/content/orclicense/ORC_License_FINAL.pdf) | Azora Law, as published by Chaosium, no date | Official primary, by a copy marked interim |
 | S14 | [ORC answers and explanations](https://www.chaosium.com/content/orclicense/ORC_AxE_FINAL.pdf) | Azora Law, as published by Chaosium, no date | Official primary, by a copy |
+| S15 | [ORC License, final](https://azoralaw.com/wp-content/uploads/2023/09/ORC-License.FINAL_.pdf) | Azora Law, 2023-09 by its address | Official primary; the notice and the definitions, by a digest |
+| S16 | [The final ORC license is here](https://www.enworld.org/threads/the-final-open-rpg-creator-orc-license-is-here.698527/) | EN World, 2023-06-30 | Reliable secondary |
+| S17 | [Various licenses and comments about them](https://www.gnu.org/licenses/license-list.html) | Free Software Foundation, no date | Official primary; the entries on Creative Commons |
+| S18 | [17 U.S.C. 107](https://uscode.house.gov/us/usc/t17/s107/) | United States Code, no date read | Official primary |
+| S19 | [Fair Use Index](https://www.copyright.gov/fair-use/index.html) | U.S. Copyright Office, no date | Official primary |
+| S20 | [Law 9.610 of 1998](https://planalto.gov.br/ccivil_03/leis/l9610.htm), articles 8, 46 and 47 | Presidency of Brazil, 1998-02-19 | Official primary |
+| S21 | [Games](https://www.copyright.gov/register/tx-games.html) | U.S. Copyright Office, no date | Official primary |
+| S22 | [CC BY 4.0, legal code](https://creativecommons.org/licenses/by/4.0/legalcode) | Creative Commons, no date read | Official primary; sections 1 and 2 |
 
 ## Log
 
@@ -367,9 +375,30 @@ address was recorded.
 - The maker allowed the two sites of the publishers in the agent's
   environment on 2026-12-30, and the four files were downloaded. They are
   not in the repository (D-014).
-- For R-006: the copy of the ORC licence is marked interim, and its number
-  at the Library of Congress is still to be filled in. The
-  [page of Chaosium](https://chaosium.com/orclicense) gives TX 9-307-067.
-- For R-006: may a story under a copyleft licence stand in one content with
-  parts under ORC or CC BY? The chapter of the experiment does this.
+- The copy of the ORC licence behind S13 is marked interim, with no
+  registration number. The final text [S15] has TX 9-307-067. The
+  announcement of 2023-06-30 says that only the number would be added
+  [S16]. The two texts were not compared word by word.
+- May a story under a copyleft licence stand beside rules under other
+  terms? Beside CC BY 4.0, yes: the Free Software Foundation finds it
+  compatible with the GPL [S17], and this page extends that to the AGPL.
+  Beside ORC there is a risk. Section 5c of the AGPL asks for the whole work
+  under the AGPL, and section II.b of the ORC licence allows no other terms
+  on the rules [S13]. ORC lets the story keep terms of its own, so the
+  example stories of the project are under CC BY 4.0 (D-035).
+- The maker asked to consider fair use where it applies (D-036). In the
+  United States a court weighs it case by case, by four factors, and no
+  fixed amount is safe [S18] [S19]. Brazil has a list instead: quoting for
+  study or criticism with the source named, and small excerpts under
+  conditions [S20]. It also leaves the rules of games as such out of
+  protection, and the United States does the same with the method of a game
+  [S20] [S21].
+- So it covers a short quote in a study, a review or a page like this one.
+  This page does not rest on it to copy whole stat blocks, or to let an
+  adventure ignore the terms of its parts. An instance in another country
+  answers to another law. The three licences leave such rights as they are:
+  section 2 of the AGPL, V.b of ORC [S13] and 2(a)(2) of CC BY 4.0 [S22].
+- For the lawyer (R-006): are the story and the stat blocks of an adventure
+  one work, or separate works side by side? How far does fair use, or the
+  Brazilian list, reach for an instance open to every country? This page gives no legal advice.
 - Limit: the digest can miss a detail in the sources read that way.
