@@ -322,6 +322,8 @@ What it does not show:
 
 ## Assumptions
 
+The maker confirmed the four on 2026-12-30.
+
 - D-030: a variant is a content of its own, stored whole.
 - D-031: a campaign stays on its version until a person accepts a newer one.
 - D-032: rights are kept per part, with the content as the default.

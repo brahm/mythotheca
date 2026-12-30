@@ -19,10 +19,10 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
 | D-034 | 2026-12-30 | The system under ORC that tests the content model with the SRD 5.1 (D-012) is Basic Roleplaying; the experiment of R-003 is approved and stays on the branch prototype/content-model | Current |
-| D-033 | 2026-12-30 | The session state is kept until a person clears it, and changes the campaign only by an action of a person | Current (assumed, not contested) |
-| D-032 | 2026-12-30 | Rights and credits are kept per part of a content, and a part without its own follows what contains it | Current (assumed, not contested) |
-| D-031 | 2026-12-30 | A campaign stays on the version it uses and keeps its changes apart; a newer version enters only when a person accepts it | Current (assumed, not contested) |
-| D-030 | 2026-12-30 | A variant (translation, adaptation, conversion to another system) is a content of its own, stored whole, with its identifier, versions and licence and a link to the exact version it came from | Current (assumed, not contested) |
+| D-033 | 2026-12-30 | The session state is kept until a person clears it, and changes the campaign only by an action of a person | Current |
+| D-032 | 2026-12-30 | Rights and credits are kept per part of a content, and a part without its own follows what contains it | Current |
+| D-031 | 2026-12-30 | A campaign stays on the version it uses and keeps its changes apart; a newer version enters only when a person accepts it | Current |
+| D-030 | 2026-12-30 | A variant (translation, adaptation, conversion to another system) is a content of its own, stored whole, with its identifier, versions and licence and a link to the exact version it came from | Current |
 | D-029 | 2026-12-30 | The MVP hypothesis (D-010) stays a hypothesis after the interviews; R-008 compares it with an option that prepares content to open in the tools people already use, such as Foundry VTT; the virtual tabletop stays out (D-008) | Current |
 | D-028 | 2026-12-22 | Interviews: everyone answers in writing, in a form (Google Forms) that the maker shares; the maker chooses the people; the agent prepares the form and writes the synthesis from the answers | Current |
 | D-027 | 2026-12-22 | Interviews: adults only, about 20 minutes to answer, no name asked, the answers outside the repository and deleted when the Discovery ends; the first five are three game masters, one author and one organiser; the thresholds that test D-009 and D-010 are in docs/research/interviews.md | Current (assumed, not contested) |
