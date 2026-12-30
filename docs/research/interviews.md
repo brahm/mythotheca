@@ -1,8 +1,10 @@
 # Interviews
 
-Front R-002 of the [Discovery](../roadmap.md). On 2026-12-22 the questions
-are ready and nobody has answered. The findings below are empty until
-answers come: nothing is filled in from guesses.
+Front R-002 of the [Discovery](../roadmap.md). On 2026-12-30 the
+[findings](#findings) cover 19 answers. The game master holds as the first
+user, narrowly. The MVP hypothesis does not hold as it was written: what
+costs most is making maps and running the virtual tabletop, more than
+finding or keeping content.
 
 Everyone answers in writing, in a Google Forms that the maker shares. The
 maker chooses the people. The agent prepares the form and writes the
@@ -139,7 +141,117 @@ still brings one, the page says so and the maker decides whether to go on.
 
 ## Findings
 
-None yet. Nobody has answered.
+19 people answered between 2026-12-22 and 2026-12-29: 12 game masters
+(E01, E04, E06, E07, E10, E11, E14 to E19), 2 authors (E03, E12), 1
+organiser (E08) and 4 who only play (E02, E05, E09, E13). All authorised
+the use of their answers and the quotes, which are translated here.
+
+### What contradicts the hypotheses
+
+The costliest episodes of the last 12 months are mostly about maps and
+the virtual tabletop, which the MVP leaves out (D-008, D-010). E19 spends
+hours in a map editor to get a good grid. E11 names as the largest cost
+"understanding Foundry VTT", with more than 20 hours of lessons watched.
+Of the three game masters whose cost counts, only E10 names content: they pay for ready adventures and maps because
+adapting one is "much faster and easier" than building it.
+
+Losing content because a service closed is real but rare here. One person
+tells it (E19). The other losses come from paper, a phone, a program or a
+machine.
+
+Nobody describes a poor network as a usual problem of the table.
+
+### The result of each test
+
+| What was tested | Result | Evidence |
+| --- | --- | --- |
+| The game master is the first user (D-009) | Holds, narrowly | Three tell a cost of the last 12 months in preparing: E10 (money, though they also marked "nothing important"), E11 (time, money, will to play), E19 (time). E17 names the time of building a world, and enjoys it. E04 and E07 name the price of books, which is not an episode of preparing. One author names the time of a translation (E12) and the organiser names no such cost |
+| The MVP starts from a library and the preparation of an adventure (D-010) | Does not hold as written | Of those three, one is about adapting content (E10) and two are about maps and the virtual tabletop (E11, E19). Content appears often in the other answers, with no date or a small cost |
+| People lose content when a service changes or closes | Holds, by one case | E19 lost a campaign of dozens of sessions when the site that kept it closed. The date is unknown |
+| Playing in person with a poor network is common | Not shown | E14 had trouble with a phone connection and solved it. E10 and E19 keep everything offline when they play in person, and do not say that a poor network is the reason |
+
+On 2026-12-30 the maker kept D-010 as a hypothesis, to be compared in
+R-008 with an option closer to the tools people already use (D-029).
+
+### The pains with a date and a cost
+
+The form asks for the date and the cost of one thing only, the one that
+weighed most. These are the pains told that way.
+
+| Pain | Who | Last time | Cost |
+| --- | --- | --- | --- |
+| Making maps takes hours | E19 | Last 12 months | Time |
+| Learning and setting up the virtual tabletop | E11 | Last 12 months | Time, money, will to play |
+| Paying for ready content to save preparation | E10 | Last month | Money |
+| Building a world takes long | E17 | Last 12 months | Time, a session |
+| The price of official books and material | E04, E07 | Last month | Money; E07 adds time and will to play |
+| Finding books with no easy or official access in Brazil | E05 | Last 12 months | Time, money |
+| Translating a title that has no translation | E12 | Last 12 months | Time |
+| Making a new character sheet | E13 | Last 12 months | Time |
+| Getting everyone to agree on a date | E06 | Over a year ago | Time, money, a session |
+| Players who leave or do not fit the table | E01, E15 | Over a year ago | Time, will to play |
+| Too many tools and modules, which pull away from the story | E18 | Over a year ago | "All I had" |
+| Printing one's own version of the manuals | E03 | Over a year ago | Time, money |
+
+E16 marked time in the last 12 months and did not say on what.
+
+### Told without a date or without a cost
+
+These episodes count less by the rule of this page. They matter because
+several people tell them without being led to.
+
+- Looking for a rule during the game: E01, E06, E07, E15, E17 and E19.
+  Most decide something on the spot and go on, so the cost is small. E07
+  says it happens "constantly", with spells and specific mechanics.
+- Material spread over many places: a drive and a notebook (E06); a drive,
+  a site and printed books (E17); a chat server and the virtual tabletop
+  after three other tools were tried (E18). E11 lost much of the notes of
+  their longest campaign, kept in notebooks.
+- Adapting what others made: E07, E11, E17, E18 and E19 change creatures
+  or adventures. E11 converted the characters of an adventure to a newer
+  edition of the rules. E10 rearranges the material into episodes.
+- Losing something: sheets on paper (E01, E03, E06, E17), a map erased by
+  a fault of the editor (E06), a phone that fell (E15), a machine in the
+  cloud (E18). Four answer with copies: photographs of the sheets (E06 and
+  the players of E16), or planned backups (E10, E14).
+- AI as a tool of the game master: E04, E11, E14 and E17 use it. E17 uses
+  it to search their own documents and keep the story coherent. E04
+  spends the most effort correcting it, E16 found its ideas "horrible" and
+  E18 wants to stop.
+
+### Opinions, with no episode
+
+- E04 would like an AI made for RPGs. The Core holds none (D-005).
+- E19 misses questions on finding new players.
+- E08 and E15 would choose more than one profile.
+
+### What this suggests to the other fronts
+
+These are proposals, not findings.
+
+- R-008 compares the MVP of D-010 with an option closer to the virtual
+  tabletop. One such option prepares content that opens in the tools people
+  already use: five people name Foundry VTT (E05, E10, E11, E18, E19).
+- R-003 covers the change of edition and the adapted creature as variants,
+  and the search of rules and notes across one's own material.
+- R-004 and R-003 keep the copy outside the service as a need: E19 is the
+  case of [the problem](../goals.md#the-problem), told by a user.
+- R-005 includes the map editors and Foundry VTT in its matrix.
+- R-006 adds the question of a translation made by a fan and shared in a
+  community, which E12 tells.
+
+### How far these findings go
+
+- Two authors and one organiser answered. Their pains are barely tested,
+  so the first user was compared with almost nobody.
+- The sample leans to D&D and to people the maker could reach. It was not
+  recorded who is close to the maker, or who plays outside Brazil.
+- Many answers are short. Some costs come without the story behind them.
+- The stopping rule was not met. The last three answers still brought new
+  pains: building a world (E17), too many tools (E18) and maps (E19). The
+  front passed the limit of ten, and the maker chose on 2026-12-30 to
+  stop: more game masters would add little, and the gap is in authors and
+  organisers.
 
 ## Sources
 
@@ -171,5 +283,10 @@ page is not legal advice; front R-006 holds the questions for a lawyer.
 - Limit: the critical incident questions favour extreme events. The
   question on the last session prepared balances them with an ordinary one.
 - Gap: the archived addresses. The Internet Archive could not be reached
-  from the agent's environment on 2026-12-22. They are due before R-002 is
-  done.
+  from the agent's environment on 2026-12-22. The maker accepted on
+  2026-12-30 to close the front without them.
+- 2026-12-30. The maker brought the 19 answers in a file. The agent read
+  every column except the contact, which a script left out.
+- Limit: the form asks for a date and a cost only for what weighed most.
+  The question on losses has no date, so the losses count as told without
+  one.
