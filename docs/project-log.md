@@ -914,8 +914,9 @@ the same terms (D-006). An application that could approve would approve
 itself.
 
 What followed. A fight in another tool does not update Mythotheca live, and
-a separate editor can only propose. The page asks the maker whether to keep
-it so.
+a separate editor can only propose. The page keeps
+[the two alternatives](specs/integration-contracts.md#questions-for-the-maker)
+for the maker, and each would change boundary 4.
 
 ### D-039: no central registry of applications (2026-12-30)
 

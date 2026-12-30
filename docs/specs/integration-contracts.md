@@ -178,7 +178,7 @@ application can do them. If one could approve, it would approve itself.
 
 The limit is the same for an official product, so D-006 holds. A phone app
 made by the founder, for example, could only propose. Whether that is worth
-its price is [the question to the maker](#questions-for-the-maker).
+its price is [for the maker to say](#questions-for-the-maker).
 
 ### The record
 
@@ -222,7 +222,7 @@ it, every row still works.
 
 U7 has a limit. The points of health in Mythotheca do not follow a fight in
 the other tool blow by blow, because each change would wait for approval.
-[The question to the maker](#questions-for-the-maker) is about this.
+[The alternatives](#questions-for-the-maker) are kept for the maker.
 
 ## Acceptance criteria
 
@@ -392,25 +392,27 @@ Narrator project.
   authorised it, only where that person chose, and it can be taken back at
   any time.
 - D-038: only a person, in the instance, gives permission, approves a
-  proposal and publishes; approval can be of some of the changes.
+  proposal and publishes; approval can be of some of the changes. No
+  permission given beforehand replaces the approval.
 - D-039: an application asks for access on each instance, with no central
   registry and no approval by the project; the administrator of an instance
   can block it.
 
 ## Questions for the maker
 
-May an application change something without approval, when the person allows
-it beforehand? Boundary 4 says no, and the sketch follows it. It costs live
-tracking of a fight in a virtual tabletop (U7), and separate editors, such as
-a phone app.
+None blocks the sketch. One assumption of D-038 has a price the maker may
+not want to pay: no application changes anything without approval, even when
+the person would allow it beforehand. That costs live tracking of a fight in
+a virtual tabletop (U7), and separate editors, such as a phone app. The
+maker can replace it with one of two others, and each changes boundary 4:
 
-1. Never: everything is a proposal. This is the recommended option. It keeps
-   boundary 4, and opening it later breaks no application.
-2. Only the session state, with a permission of its own. The campaign stays
-   protected, since the session never changes it (D-033). Boundary 4 changes.
-3. The campaign too, with an edit permission. It allows separate
-   editors. The instance could no longer tell the person's hand from a program
-   acting alone. Boundary 4 changes.
+- Only the session state takes direct changes, with a permission of its own.
+  The campaign stays protected, since the session never changes it (D-033).
+- The campaign takes them too, with an edit permission. The instance could
+  no longer tell the person's hand from a program acting alone.
+
+The sketch keeps the boundary because opening it later breaks no
+application, and closing it later would.
 
 ## Sources
 
