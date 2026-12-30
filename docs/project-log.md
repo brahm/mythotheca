@@ -741,6 +741,18 @@ change what was prepared.
 What followed. The game master takes one more step to keep what should
 last.
 
+### D-034: Basic Roleplaying is the second system (2026-12-30)
+
+Decision. The experiment of R-003 is approved, with the SRD 5.1 and Basic
+Roleplaying.
+
+Why. The maker first chose Pathfinder 2e and changed the answer minutes
+later. Basic Roleplaying is further from D&D, so it tests more: it rolls
+percentages, and has no armour class or challenge rating.
+
+What followed. The [experiment](specs/content-model.md#the-experiment)
+passed on both systems and corrected five points of the draft.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The

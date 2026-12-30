@@ -2,9 +2,10 @@
 
 A candidate, written on 2026-12-30 for front R-003 of the
 [Discovery](../roadmap.md). It chooses no technology (D-025), and nothing
-is built from it before the maker chooses the MVP. The test with two
-systems is [an experiment to approve](#how-it-is-checked) (D-007), so this
-page does not yet claim that the model fits both.
+is built from it before the maker chooses the MVP. One chapter and one
+monster fit it in two systems, with no exception for either
+([the experiment](#the-experiment)). That experiment also corrected five
+points of the first draft.
 
 Three kinds of statement stay apart here. [What the sources
 show](#what-the-sources-show) holds facts. The model and its criteria are
@@ -51,9 +52,9 @@ contents. A content is a tree of parts. Each part has:
 | Field | What it is |
 | --- | --- |
 | Identifier | Unique in the content, and the same in every later version |
-| Kind | Section, text, record, table, image or reference |
+| Kind | Section, text, record, schema, table, image or reference |
 | Title and text | What a person reads |
-| Audience | Everyone, or only the game master until it is revealed |
+| Audience | Everyone, or only the game master until it is revealed. A part without its own follows what contains it, and each part can be revealed alone |
 | Rights | Only where they differ from those of the content |
 | Parts | The parts inside it, in order |
 
@@ -69,18 +70,23 @@ version of that system's schema, and the data.
 
 A system is a content too. It publishes the schemas of its records: the
 names, the types and the labels of the fields, and which ones the session
-tracks, with their starting value. The Core reads the schema and knows
+tracks. The Core reads the schema and knows
 nothing of armour, levels or health. A field that only one system has
 lives in the schema of that system.
 
-Every record also carries its text. An instance without the schema shows
-the text and keeps the data untouched.
+Every record also carries its text, which the reader always sees, beside
+the fields. The text can quote a field by its path, as in "a DC {dc}
+check". When a campaign changes the field, the sentence changes with it.
+An instance without the schema shows the text and keeps the data untouched.
 
 ### References
 
 A reference names a content, a version and, when needed, a part. It also
 keeps a label. When the target is missing, the reader sees the label and
 what is missing, and the reference stays.
+
+A campaign that has its own instance of the target sees that one. The wolf
+of the chapter is then the wolf the game master changed.
 
 ### Identifiers
 
@@ -107,9 +113,10 @@ conversion.
 
 ### The campaign instance
 
-It stores the version it uses and a list of changes. A change adds,
-replaces, hides or moves one part, or sets one field of a record. It says
-who made it and when, and it can be undone.
+A campaign has one instance for each content it changes, such as the
+adventure and the bestiary. Each stores the version it uses and a list of
+changes. A change adds, replaces, hides or moves one part, or sets one
+field of a record. It says who made it and when, and it can be undone.
 
 When a newer version exists, the game master sees what it changes and what
 clashes with their own changes. They accept it or stay where they are. The
@@ -121,7 +128,9 @@ permission accepts it ([boundary 4](../architecture.md#the-boundaries)).
 ### The session state
 
 One monster of the chapter can appear three times in a fight. Each
-appearance is an occurrence, with its own current values. The state holds
+appearance is an occurrence, with its own current values. It can also fix
+any other field for itself. In Basic Roleplaying the wolf is published as
+dice and averages, and each wolf at the table is rolled. The state holds
 the occurrences, the tracked fields, the order of turns and what was
 revealed to whom.
 
@@ -178,16 +187,19 @@ of the author's instance takes nothing from the table.
   campaign.
 - AC-15. A part for the game master never reaches a player before it is
   revealed, in the page, the search or the player's export.
-- AC-16. An imported file is untrusted. One that is malformed or too large
+- AC-16. A field that the campaign changed shows its new value in the text
+  of the record too, with or without the schema.
+- AC-17. An imported file is untrusted. One that is malformed or too large
   is refused with a reason, and leaves no half-imported content.
 
 ## What the sources show
 
-The two reference systems describe a monster with different ideas. The
-goblin of the SRD 5.1 has an armour class, six abilities with modifiers and
-a challenge rating [S01]. The bear of Basic Roleplaying has abilities given
-as dice, armour as points, and a percentage for each skill and attack
-[S02]. A list of common fields would leave most of each out.
+The two reference systems describe the same animal with different ideas.
+The wolf of the SRD 5.1 has an armour class, six abilities with modifiers
+and a challenge rating [S01]. The wolf of Basic Roleplaying has five
+characteristics given as dice, armour as points, and a percentage for each
+skill and attack [S02]. A list of common fields would leave most of each
+out.
 
 Foundry VTT already separates the two. The type of a document is common,
 and what belongs to a rules system sits under one `system` field that the
@@ -212,7 +224,7 @@ attribution as separate relations [S10].
 
 A UUID needs no central registration [S11].
 
-The licences ask for more than a name at the end:
+The licences were read in full, and ask for more than a name at the end:
 
 - The SRD 5.1 is under CC BY 4.0 and gives the text of the attribution that
   a work using it must carry [S12].
@@ -269,25 +281,44 @@ must follow the changes of that tool.
 
 ## How it is checked
 
-By an experiment that waits for the maker's yes. It stays out of `main`
-(D-007), and has these steps:
+By [the experiment](#the-experiment) for AC-1 to AC-14 and AC-16. It checks
+the page of AC-15 only: the search and the player's export need a program,
+and so does AC-17. The product tests each criterion again when it exists.
 
-1. Read the licences of both systems in the original documents, and hand
-   the result to R-006.
-2. Write one short chapter of our own, with one monster of the SRD 5.1.
-3. Make its conversion to a system under ORC, with one monster of that
-   system.
-4. Add a new version, a campaign instance with changes and a session state.
-5. Run a script that checks AC-1 to AC-14, except AC-3, AC-12 and AC-13,
-   which are read by eye.
-6. List every exception that one system needed.
+### The experiment
 
-Neither the SRD 5.1 nor the text of the ORC system brings an adventure we
-rely on, so the chapter is ours. The files under other licences carry their
-own notices. AC-15 and AC-16 need a program, and are tested when one exists.
+The maker approved it on 2026-12-30 (D-034). It is on the branch
+[`prototype/content-model`](https://github.com/brahm/mythotheca/tree/prototype/content-model/prototype/content-model)
+and never enters `main` (D-007). It has a short chapter of our own, its
+conversion, and the wolf of each system. One script runs the same steps on
+both: a new version, a campaign with six changes, a fight with three wolves
+and an export.
 
-The front ends when both examples fit with no exception per system, or this
-page explains the exception.
+Every criterion it covers passes on both. AC-3 applies only to the
+conversion, since the original derives from nothing. Nine breaks made on
+purpose in the code of the model were all caught.
+
+No system needed an exception. The model has no word of either one, and
+the differences are in the schemas. The first draft did need corrections,
+and each serves both systems:
+
+| What the draft missed | What changed |
+| --- | --- |
+| A schema had no place in the tree | It is a kind of part |
+| The text of a record vanished when its fields were shown, and with it a piece of the story | The text is always shown |
+| A changed field left the old number in the text | The text quotes the field |
+| Changing the wolf meant changing another content | A campaign has one instance per content, and references follow it |
+| An animal rolled at the table had nowhere to keep its values | An occurrence can fix any field |
+
+What it does not show:
+
+- It is one short chapter and one simple monster. A spell list, a class or
+  a long table can still bring surprises.
+- "Three wolves" is only text, so a person creates the three occurrences.
+- An original and its conversion repeat the whole story. The parts keep the
+  link, and nothing carries a correction from one to the other.
+- The changes are applied in order on a small file. Size and speed were not
+  measured.
 
 ## Assumptions
 
@@ -298,19 +329,19 @@ page explains the exception.
 
 ## Questions for the maker
 
-Approve the experiment? The recommendation is yes, with Basic Roleplaying
-as the system under ORC. It rolls percentages and has no armour class or
-challenge rating. Pathfinder is closer to D&D, so it would test less.
+None. The maker reviews the front (D-019).
 
 ## Sources
 
-Opened on 2026-12-30 through a tool that returns a digest with short
-quotes. No archived address was recorded.
+Opened on 2026-12-30. S01, S02 and S12 to S14 were read in the original
+file: the licences whole, the rules only in the pages named. The others were
+read through a tool that returns a digest with short quotes. No archived
+address was recorded.
 
 | Code | Source | Author and date | Kind |
 | --- | --- | --- | --- |
-| S01 | [Goblin, SRD 5.1](https://dnd-srd-sphinx.readthedocs.io/en/latest/monster/goblin.html) | A copy of the text of Wizards of the Coast, no date | Unofficial copy of a primary source |
-| S02 | [Sample foe, Basic Roleplaying](https://brp.chaosium.com/basic-roleplaying/7-0-sample-foe) | Chaosium, no date | Official primary; the page shows no licence |
+| S01 | [SRD 5.1](https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf), page 393 | Wizards of the Coast, no date read | Official primary |
+| S02 | [Basic Roleplaying, ORC content document](https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf), pages 263 to 265 | Chaosium, no date read | Official primary |
 | S03 | [System data models](https://foundryvtt.com/article/system-data-models) | Foundry VTT, no date | Official primary |
 | S04 | [Actor delta](https://foundryvtt.com/article/v11-actor-delta/) | Foundry VTT, no date | Official primary |
 | S05 | [Compendium packs](https://foundryvtt.com/article/compendium/) | Foundry VTT, no date | Official primary |
@@ -320,9 +351,9 @@ quotes. No archived address was recorded.
 | S09 | [translationOfWork](https://schema.org/translationOfWork) | Schema.org, no date | Official primary |
 | S10 | [PROV-DM](https://www.w3.org/TR/prov-dm/) | W3C, 2013-04-30 | Official primary; read up to the start of section 5.5 |
 | S11 | [RFC 9562, UUIDs](https://www.rfc-editor.org/rfc/rfc9562.html) | K. Davis, B. Peabody and P. Leach, 2024-05 | Official primary; the end was not read |
-| S12 | [SRD 5.1 under CC BY 4.0](https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf) | Wizards of the Coast, no date read | Official primary; the legal notice only |
-| S13 | [ORC License](https://www.chaosium.com/content/orclicense/ORC_License_FINAL.pdf) | As published by Chaosium, no date read | Official primary, read as a paraphrase |
-| S14 | [ORC answers and explanations](https://www.chaosium.com/content/orclicense/ORC_AxE_FINAL.pdf) | As published by Chaosium, no date read | Official primary, read as a digest |
+| S12 | [SRD 5.1](https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf), page 1 | Wizards of the Coast, no date read | Official primary |
+| S13 | [ORC License](https://www.chaosium.com/content/orclicense/ORC_License_FINAL.pdf) | Azora Law, as published by Chaosium, no date | Official primary, by a copy marked interim |
+| S14 | [ORC answers and explanations](https://www.chaosium.com/content/orclicense/ORC_AxE_FINAL.pdf) | Azora Law, as published by Chaosium, no date | Official primary, by a copy |
 
 ## Log
 
@@ -330,12 +361,12 @@ quotes. No archived address was recorded.
   Basic Roleplaying, the ORC licence, Foundry's actor delta and document
   source, the IFLA model, PROV-DM, JSON Merge Patch, UUID version 7 and
   Schema.org translations.
-- Limit: the agent's environment blocks direct downloads from these sites.
-  The digest can miss a detail, so the experiment starts from the original
-  documents.
-- Gap: the creatures chapter in the
-  [ORC document of Basic Roleplaying](https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf)
-  was cut before its monsters. S02 shows a bear with no licence on the page.
-  [Another copy](https://mojobob.com/roleplay/BasicRoleplaying-ORC-3-Gamemaster.pdf)
-  lists a bear in its contents, and its entry was not read.
-- Gap: the page of the black bear in the copy of S01 did not open.
+- The maker allowed the two sites of the publishers in the agent's
+  environment on 2026-12-30, and the four files were downloaded. They are
+  not in the repository (D-014).
+- For R-006: the copy of the ORC licence is marked interim, and its number
+  at the Library of Congress is still to be filled in. The
+  [page of Chaosium](https://chaosium.com/orclicense) gives TX 9-307-067.
+- For R-006: may a story under a copyleft licence stand in one content with
+  parts under ORC or CC BY? The chapter of the experiment does this.
+- Limit: the digest can miss a detail in the sources read that way.

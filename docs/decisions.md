@@ -18,6 +18,7 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-034 | 2026-12-30 | The system under ORC that tests the content model with the SRD 5.1 (D-012) is Basic Roleplaying; the experiment of R-003 is approved and stays on the branch prototype/content-model | Current |
 | D-033 | 2026-12-30 | The session state is kept until a person clears it, and changes the campaign only by an action of a person | Current (assumed, not contested) |
 | D-032 | 2026-12-30 | Rights and credits are kept per part of a content, and a part without its own follows what contains it | Current (assumed, not contested) |
 | D-031 | 2026-12-30 | A campaign stays on the version it uses and keeps its changes apart; a newer version enters only when a person accepts it | Current (assumed, not contested) |
