@@ -685,6 +685,19 @@ the prompts are in the help of each question, and a last question asks
 for a contact. Written answers tend to be shorter; the synthesis says when
 an episode came without its date or its cost.
 
+### D-029: the MVP hypothesis goes to R-008 (2026-12-30)
+
+Decision. D-010 stays a hypothesis. R-008 compares it with an option that
+prepares content to open in the tools people already use, such as Foundry
+VTT. The virtual tabletop stays out of the MVP (D-008).
+
+Why. The interviews did not confirm D-010 as written, and only three game
+masters told a recent cost of preparing. That is little to change the MVP
+now. The maker chose this over asking more people first and over bringing
+the virtual tabletop into the MVP.
+
+What followed. The row of R-008 names the option to compare.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The

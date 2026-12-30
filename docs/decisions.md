@@ -18,6 +18,7 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-029 | 2026-12-30 | The MVP hypothesis (D-010) stays a hypothesis after the interviews; R-008 compares it with an option that prepares content to open in the tools people already use, such as Foundry VTT; the virtual tabletop stays out (D-008) | Current |
 | D-028 | 2026-12-22 | Interviews: everyone answers in writing, in a form (Google Forms) that the maker shares; the maker chooses the people; the agent prepares the form and writes the synthesis from the answers | Current |
 | D-027 | 2026-12-22 | Interviews: adults only, about 20 minutes to answer, no name asked, the answers outside the repository and deleted when the Discovery ends; the first five are three game masters, one author and one organiser; the thresholds that test D-009 and D-010 are in docs/research/interviews.md | Current (assumed, not contested) |
 | D-026 | 2026-12-12 | The kit runs in the frontier profile (rules alone, without the steps of docs/guided.md), since the agents of this project run on Claude Opus, which docs/profiles.tsv names for frontier | Current |

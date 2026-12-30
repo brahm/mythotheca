@@ -170,8 +170,8 @@ Nobody describes a poor network as a usual problem of the table.
 | People lose content when a service changes or closes | Holds, by one case | E19 lost a campaign of dozens of sessions when the site that kept it closed. The date is unknown |
 | Playing in person with a poor network is common | Not shown | E14 had trouble with a phone connection and solved it. E10 and E19 keep everything offline when they play in person, and do not say that a poor network is the reason |
 
-The test of D-010 is a question for the maker. It changes no decision by
-itself.
+On 2026-12-30 the maker kept D-010 as a hypothesis, to be compared in
+R-008 with an option closer to the tools people already use (D-029).
 
 ### The pains with a date and a cost
 
