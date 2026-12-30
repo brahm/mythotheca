@@ -18,7 +18,9 @@ specification.
 ## Licences of the contents
 
 The story of the mill is by Mythotheca contributors, under
-AGPL-3.0-or-later like the repository. Each record names its own licence.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode), by the
+maker's decision of 2026-12-30 (D-035). The code stays under
+AGPL-3.0-or-later. Each record names its own licence.
 
 5e rules: This work includes material taken from the System Reference
 Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at

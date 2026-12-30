@@ -42,4 +42,4 @@ SPDX-License-Identifier = "MIT"
 [[annotations]]
 path = "prototype/content-model/data/**"
 SPDX-FileCopyrightText = "Wizards of the Coast LLC, Chaosium Inc., 2026 Mythotheca contributors"
-SPDX-License-Identifier = "AGPL-3.0-or-later AND CC-BY-4.0 AND LicenseRef-ORC"
+SPDX-License-Identifier = "CC-BY-4.0 AND LicenseRef-ORC"

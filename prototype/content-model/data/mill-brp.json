@@ -10,7 +10,7 @@
       "label": "",
       "date": "2026-12-30",
       "rights": {
-        "licence": "AGPL-3.0-or-later",
+        "licence": "CC-BY-4.0",
         "credits": [
           "Mythotheca contributors"
         ]
@@ -25,7 +25,7 @@
         {
           "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
           "version": 1,
-          "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+          "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
           "how": "conversion"
         }
       ],
@@ -42,7 +42,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "opening"
               }
             },
@@ -54,7 +54,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "secret"
               }
             },
@@ -84,7 +84,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "tracks"
               }
             },
@@ -101,7 +101,7 @@
                   "from": {
                     "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                     "version": 1,
-                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                     "part": "fight"
                   }
                 },
@@ -118,7 +118,7 @@
                   "from": {
                     "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                     "version": 1,
-                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                     "part": "wolves"
                   }
                 }
@@ -133,7 +133,7 @@
       "label": "",
       "date": "2026-12-30",
       "rights": {
-        "licence": "AGPL-3.0-or-later",
+        "licence": "CC-BY-4.0",
         "credits": [
           "Mythotheca contributors"
         ]
@@ -148,7 +148,7 @@
         {
           "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
           "version": 1,
-          "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+          "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
           "how": "conversion"
         }
       ],
@@ -165,7 +165,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "opening"
               }
             },
@@ -177,7 +177,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "secret"
               }
             },
@@ -207,7 +207,7 @@
               "from": {
                 "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                 "version": 1,
-                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                 "part": "tracks"
               }
             },
@@ -224,7 +224,7 @@
                   "from": {
                     "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                     "version": 1,
-                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                     "part": "fight"
                   }
                 },
@@ -241,7 +241,7 @@
                   "from": {
                     "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
                     "version": 1,
-                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "digest": "cddb3bfdb012b8e927454335325fa294d7733ede37f517e1e26642b241fd16d5",
                     "part": "wolves"
                   }
                 }

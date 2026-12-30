@@ -139,7 +139,7 @@ def run(name, use):
 
     rights = find(v1, 'tracks')['rights']
     page = read(library, v1)
-    results['AC-13'] = rights['licence'] != v1['rights']['licence'] and all(c in page for c in rights['credits'])
+    results['AC-13'] = rights != v1['rights'] and all(c in page for c in rights['credits'])
 
     # AC-14: the export opens in an empty library and reads the same.
     text = export(library, campaign, session)
