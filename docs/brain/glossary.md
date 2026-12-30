@@ -3,7 +3,7 @@
 > The words of Mythotheca: what each means here, and the word not to use for it.
 
 Tags: vocabulary
-Updated: 2026-12-13
+Updated: 2026-12-30
 
 ## What we know
 
@@ -22,6 +22,9 @@ project's prose.
 | Front | One row of the Discovery, R-001 to R-008 | A phase | - |
 | SRD | System Reference Document: the rules text a publisher releases under an open licence | A whole rulebook | - |
 | Reference system | A rules system with open content used to test the content model (D-012) | A reference of verification in general | - |
+| Content | What someone publishes: an adventure, a bestiary, a monster, a set of rules ([the model](../specs/content-model.md)) | One of its versions | - |
+| Part | A piece of a content with its own identifier: a section, a text, a record, an image | A content | - |
+| Record | A part with data a program can read, such as a monster | A row of a database | - |
 | Original | A content as its author published it | A version, a variant | - |
 | Version | A later state of the same content by its author | A variant | - |
 | Variant | A content derived from an original by someone: an adaptation, a translation | A version | - |

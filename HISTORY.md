@@ -16,6 +16,7 @@ change a line, change the title of the pull request before it is merged.
 
 ## Changes since the last release
 
+* Added: what 19 people told in the interviews of the Discovery (#11)
 * Added: the questions of the Discovery interviews, as a form (#9)
 * Add the lessons of Trapdoor Technologies, the first front of the Discovery (#10)
 * Record the maker's answer on four assumed decisions (#8)
