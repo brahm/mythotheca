@@ -1,0 +1,201 @@
+{
+  "id": "819b3e3d-c0fc-5d19-b108-2e81d5f655aa",
+  "title": "Basic Roleplaying",
+  "holders": [
+    "Mythotheca contributors"
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "label": "",
+      "date": "2026-12-30",
+      "rights": {
+        "licence": "ORC",
+        "credits": [
+          "This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at various locations including www.chaosium.com/orclicense. All warranties are disclaimed as set forth therein.",
+          "Based on Basic Roleplaying: Universal Game Engine, copyright © Chaosium Inc., by Jason Durall and Steve Perrin."
+        ]
+      },
+      "authors": [
+        {
+          "name": "Mythotheca contributors",
+          "role": "author"
+        }
+      ],
+      "derives_from": [],
+      "parts": [
+        {
+          "id": "creature",
+          "kind": "schema",
+          "title": "Creature",
+          "schema": {
+            "characteristics": {
+              "type": "group",
+              "label": "Characteristics",
+              "fields": {
+                "str": {
+                  "type": "group",
+                  "label": "STR",
+                  "fields": {
+                    "dice": {
+                      "type": "text",
+                      "label": "dice"
+                    },
+                    "average": {
+                      "type": "text",
+                      "label": "average"
+                    }
+                  }
+                },
+                "con": {
+                  "type": "group",
+                  "label": "CON",
+                  "fields": {
+                    "dice": {
+                      "type": "text",
+                      "label": "dice"
+                    },
+                    "average": {
+                      "type": "text",
+                      "label": "average"
+                    }
+                  }
+                },
+                "siz": {
+                  "type": "group",
+                  "label": "SIZ",
+                  "fields": {
+                    "dice": {
+                      "type": "text",
+                      "label": "dice"
+                    },
+                    "average": {
+                      "type": "text",
+                      "label": "average"
+                    }
+                  }
+                },
+                "pow": {
+                  "type": "group",
+                  "label": "POW",
+                  "fields": {
+                    "dice": {
+                      "type": "text",
+                      "label": "dice"
+                    },
+                    "average": {
+                      "type": "text",
+                      "label": "average"
+                    }
+                  }
+                },
+                "dex": {
+                  "type": "group",
+                  "label": "DEX",
+                  "fields": {
+                    "dice": {
+                      "type": "text",
+                      "label": "dice"
+                    },
+                    "average": {
+                      "type": "text",
+                      "label": "average"
+                    }
+                  }
+                }
+              }
+            },
+            "mov": {
+              "type": "number",
+              "label": "MOV",
+              "required": true
+            },
+            "armor_points": {
+              "type": "number",
+              "label": "Armor points"
+            },
+            "armor_kind": {
+              "type": "text",
+              "label": "Armor"
+            },
+            "hit_point_range": {
+              "type": "text",
+              "label": "HP, average"
+            },
+            "hit_points_now": {
+              "type": "number",
+              "label": "HP",
+              "tracked": [
+                "hit_points_now"
+              ]
+            },
+            "power_points_now": {
+              "type": "number",
+              "label": "Power points",
+              "tracked": [
+                "power_points_now"
+              ]
+            },
+            "damage_modifier": {
+              "type": "text",
+              "label": "Damage modifier"
+            },
+            "weapons": {
+              "type": "list",
+              "label": "Attacks",
+              "fields": {
+                "name": {
+                  "type": "text",
+                  "label": "Attack"
+                },
+                "chance": {
+                  "type": "number",
+                  "label": "Chance (%)"
+                },
+                "damage": {
+                  "type": "text",
+                  "label": "Damage"
+                }
+              }
+            },
+            "skills": {
+              "type": "list",
+              "label": "Skills",
+              "fields": {
+                "name": {
+                  "type": "text",
+                  "label": "Skill"
+                },
+                "chance": {
+                  "type": "number",
+                  "label": "Chance (%)"
+                }
+              }
+            },
+            "notes": {
+              "type": "text",
+              "label": "Notes"
+            }
+          }
+        },
+        {
+          "id": "roll",
+          "kind": "schema",
+          "title": "Skill roll",
+          "schema": {
+            "skill": {
+              "type": "text",
+              "label": "Skill",
+              "required": true
+            },
+            "difficulty": {
+              "type": "text",
+              "label": "Difficulty",
+              "required": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "e9da6d86-9e91-5dea-bfcf-1c6489967119",
+  "title": "The mill at Cold Ford (Basic Roleplaying)",
+  "holders": [
+    "Mythotheca contributors"
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "label": "",
+      "date": "2026-12-30",
+      "rights": {
+        "licence": "AGPL-3.0-or-later",
+        "credits": [
+          "Mythotheca contributors"
+        ]
+      },
+      "authors": [
+        {
+          "name": "Mythotheca contributors",
+          "role": "author"
+        }
+      ],
+      "derives_from": [
+        {
+          "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+          "version": 1,
+          "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+          "how": "conversion"
+        }
+      ],
+      "parts": [
+        {
+          "id": "mill",
+          "kind": "section",
+          "title": "The mill at Cold Ford",
+          "parts": [
+            {
+              "id": "opening",
+              "kind": "text",
+              "text": "The mill of Cold Ford stands dark. Its wheel turns with no grain to grind, and wolves pace the yard.",
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "opening"
+              }
+            },
+            {
+              "id": "secret",
+              "kind": "text",
+              "audience": "gm",
+              "text": "The miller Odo Marrick hides in the loft. He sold the grain and let the wolves in to blame them.",
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "secret"
+              }
+            },
+            {
+              "id": "tracks",
+              "kind": "record",
+              "audience": "gm",
+              "title": "Tracks in the mud",
+              "text": "A roll of {skill} ({difficulty}) shows that someone opened the gate from inside.",
+              "rights": {
+                "licence": "ORC",
+                "credits": [
+                  "This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at various locations including www.chaosium.com/orclicense. All warranties are disclaimed as set forth therein.",
+                  "Based on Basic Roleplaying: Universal Game Engine, copyright © Chaosium Inc., by Jason Durall and Steve Perrin."
+                ]
+              },
+              "data": {
+                "skill": "Track",
+                "difficulty": "Average"
+              },
+              "schema": {
+                "content": "819b3e3d-c0fc-5d19-b108-2e81d5f655aa",
+                "version": 1,
+                "digest": "ee7386d9dbec2c259b5526193fc6d1b2157affa650cefd19592e801e73b32cc3",
+                "part": "roll"
+              },
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "tracks"
+              }
+            },
+            {
+              "id": "yard",
+              "kind": "section",
+              "title": "Wolves in the yard",
+              "audience": "gm",
+              "parts": [
+                {
+                  "id": "fight",
+                  "kind": "text",
+                  "text": "Three wolves attack whoever crosses the yard. They flee when two have fallen.",
+                  "from": {
+                    "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                    "version": 1,
+                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "part": "fight"
+                  }
+                },
+                {
+                  "id": "wolves",
+                  "kind": "reference",
+                  "label": "Wolf",
+                  "target": {
+                    "content": "4e18f804-5ebb-5e0a-b0e9-a7211eadffe3",
+                    "version": 1,
+                    "digest": "fd1260c1e984b2e412b39c715b9213a8038131f3491c2ce1e44ba192b55cb202",
+                    "part": "wolf"
+                  },
+                  "from": {
+                    "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                    "version": 1,
+                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "part": "wolves"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "label": "",
+      "date": "2026-12-30",
+      "rights": {
+        "licence": "AGPL-3.0-or-later",
+        "credits": [
+          "Mythotheca contributors"
+        ]
+      },
+      "authors": [
+        {
+          "name": "Mythotheca contributors",
+          "role": "author"
+        }
+      ],
+      "derives_from": [
+        {
+          "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+          "version": 1,
+          "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+          "how": "conversion"
+        }
+      ],
+      "parts": [
+        {
+          "id": "mill",
+          "kind": "section",
+          "title": "The mill at Cold Ford",
+          "parts": [
+            {
+              "id": "opening",
+              "kind": "text",
+              "text": "The mill of Cold Ford stands dark. Its wheel turns with no grain to grind, and wolves pace the yard.",
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "opening"
+              }
+            },
+            {
+              "id": "secret",
+              "kind": "text",
+              "audience": "gm",
+              "text": "The miller Odo Marrick hides in the loft. In autumn he sold the grain and let the wolves in to blame them.",
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "secret"
+              }
+            },
+            {
+              "id": "tracks",
+              "kind": "record",
+              "audience": "gm",
+              "title": "Tracks in the mud",
+              "text": "A roll of {skill} ({difficulty}) shows that someone opened the gate from inside.",
+              "rights": {
+                "licence": "ORC",
+                "credits": [
+                  "This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at various locations including www.chaosium.com/orclicense. All warranties are disclaimed as set forth therein.",
+                  "Based on Basic Roleplaying: Universal Game Engine, copyright © Chaosium Inc., by Jason Durall and Steve Perrin."
+                ]
+              },
+              "data": {
+                "skill": "Track",
+                "difficulty": "Difficult"
+              },
+              "schema": {
+                "content": "819b3e3d-c0fc-5d19-b108-2e81d5f655aa",
+                "version": 1,
+                "digest": "ee7386d9dbec2c259b5526193fc6d1b2157affa650cefd19592e801e73b32cc3",
+                "part": "roll"
+              },
+              "from": {
+                "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                "version": 1,
+                "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                "part": "tracks"
+              }
+            },
+            {
+              "id": "yard",
+              "kind": "section",
+              "title": "Wolves in the yard",
+              "audience": "gm",
+              "parts": [
+                {
+                  "id": "fight",
+                  "kind": "text",
+                  "text": "Three wolves attack whoever crosses the yard. They flee when two have fallen.",
+                  "from": {
+                    "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                    "version": 1,
+                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "part": "fight"
+                  }
+                },
+                {
+                  "id": "wolves",
+                  "kind": "reference",
+                  "label": "Wolf",
+                  "target": {
+                    "content": "4e18f804-5ebb-5e0a-b0e9-a7211eadffe3",
+                    "version": 1,
+                    "digest": "fd1260c1e984b2e412b39c715b9213a8038131f3491c2ce1e44ba192b55cb202",
+                    "part": "wolf"
+                  },
+                  "from": {
+                    "content": "401fdad8-c022-5aad-9a96-ec23d7d4bcde",
+                    "version": 1,
+                    "digest": "63a2f3540fb53ec84e5bb46101f8d8c4cbf77a8151a95e8b3488cbc8d48ba3cd",
+                    "part": "wolves"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "b384d5d9-1ed3-5ef2-9e60-7ae5f541c412",
+  "title": "Beasts of the ford (5e)",
+  "holders": [
+    "Mythotheca contributors"
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "label": "",
+      "date": "2026-12-30",
+      "rights": {
+        "licence": "CC-BY-4.0",
+        "credits": [
+          "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode."
+        ]
+      },
+      "authors": [
+        {
+          "name": "Mythotheca contributors",
+          "role": "author"
+        }
+      ],
+      "derives_from": [],
+      "parts": [
+        {
+          "id": "wolf",
+          "kind": "record",
+          "title": "Wolf",
+          "text": "Wolf. AC {armor_class}, {hit_points} hit points, speed {speed_ft} ft. Bite +{attacks.bite.to_hit}, 7 piercing damage, DC 11 Strength or prone.",
+          "data": {
+            "size": "Medium",
+            "type": "beast",
+            "alignment": "unaligned",
+            "armor_class": 13,
+            "armor_note": "natural armor",
+            "hit_points": 11,
+            "hit_dice": "2d8 + 2",
+            "speed_ft": 40,
+            "abilities": {
+              "str": {
+                "score": 12,
+                "modifier": 1
+              },
+              "dex": {
+                "score": 15,
+                "modifier": 2
+              },
+              "con": {
+                "score": 12,
+                "modifier": 1
+              },
+              "int": {
+                "score": 3,
+                "modifier": -4
+              },
+              "wis": {
+                "score": 12,
+                "modifier": 1
+              },
+              "cha": {
+                "score": 6,
+                "modifier": -2
+              }
+            },
+            "saves_and_skills": [
+              {
+                "id": "perception",
+                "name": "Perception",
+                "bonus": 3
+              },
+              {
+                "id": "stealth",
+                "name": "Stealth",
+                "bonus": 4
+              }
+            ],
+            "passive_perception": 13,
+            "challenge": "1/4",
+            "xp": 50,
+            "traits": [
+              {
+                "id": "keen",
+                "name": "Keen Hearing and Smell",
+                "rule": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+              },
+              {
+                "id": "pack",
+                "name": "Pack Tactics",
+                "rule": "The wolf has advantage on attack rolls against a creature if at least one of the wolf’s allies is within 5 feet of the creature and the ally isn’t incapacitated."
+              }
+            ],
+            "attacks": [
+              {
+                "id": "bite",
+                "name": "Bite",
+                "to_hit": 4,
+                "reach_ft": 5,
+                "damage": "7 (2d4 + 2) piercing",
+                "effect": "A creature must succeed on a DC 11 Strength saving throw or be knocked prone."
+              }
+            ]
+          },
+          "schema": {
+            "content": "4dcc2000-2e97-5d34-a5a6-18d5e26a1b88",
+            "version": 1,
+            "digest": "38d64feadf37092ac2a874c97867405d0b90eaddec5c2f1bbcc0390c2b2ef3ee",
+            "part": "creature"
+          }
+        }
+      ]
+    }
+  ]
+}

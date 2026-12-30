@@ -1,0 +1,107 @@
+{
+  "id": "4e18f804-5ebb-5e0a-b0e9-a7211eadffe3",
+  "title": "Beasts of the ford (Basic Roleplaying)",
+  "holders": [
+    "Mythotheca contributors"
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "label": "",
+      "date": "2026-12-30",
+      "rights": {
+        "licence": "ORC",
+        "credits": [
+          "This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at various locations including www.chaosium.com/orclicense. All warranties are disclaimed as set forth therein.",
+          "Based on Basic Roleplaying: Universal Game Engine, copyright © Chaosium Inc., by Jason Durall and Steve Perrin."
+        ]
+      },
+      "authors": [
+        {
+          "name": "Mythotheca contributors",
+          "role": "author"
+        }
+      ],
+      "derives_from": [],
+      "parts": [
+        {
+          "id": "wolf",
+          "kind": "record",
+          "title": "Wolf",
+          "text": "Wolf. MOV {mov}, {armor_points}-point {armor_kind}, {hit_point_range} hit points. Bite {weapons.bite.chance}%, {weapons.bite.damage}. Dodge {skills.dodge.chance}%, Track {skills.track.chance}%.",
+          "data": {
+            "characteristics": {
+              "str": {
+                "dice": "2D6+6",
+                "average": "13"
+              },
+              "con": {
+                "dice": "3D6",
+                "average": "10–11"
+              },
+              "siz": {
+                "dice": "2D6+1",
+                "average": "8"
+              },
+              "pow": {
+                "dice": "3D6",
+                "average": "10–11"
+              },
+              "dex": {
+                "dice": "2D6+6",
+                "average": "13"
+              }
+            },
+            "mov": 10,
+            "armor_points": 2,
+            "armor_kind": "fur",
+            "hit_point_range": "9–10",
+            "damage_modifier": "—",
+            "weapons": [
+              {
+                "id": "bite",
+                "name": "Bite",
+                "chance": 30,
+                "damage": "1D8+½dm"
+              }
+            ],
+            "skills": [
+              {
+                "id": "dodge",
+                "name": "Dodge",
+                "chance": 35
+              },
+              {
+                "id": "listen",
+                "name": "Listen",
+                "chance": 75
+              },
+              {
+                "id": "sense",
+                "name": "Sense",
+                "chance": 90
+              },
+              {
+                "id": "spot",
+                "name": "Spot",
+                "chance": 60
+              },
+              {
+                "id": "track",
+                "name": "Track",
+                "chance": 80
+              }
+            ],
+            "notes": "Several wolves may attack one target. Large ones may try to knock it down."
+          },
+          "schema": {
+            "content": "819b3e3d-c0fc-5d19-b108-2e81d5f655aa",
+            "version": 1,
+            "digest": "ee7386d9dbec2c259b5526193fc6d1b2157affa650cefd19592e801e73b32cc3",
+            "part": "creature"
+          }
+        }
+      ]
+    }
+  ]
+}
