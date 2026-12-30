@@ -18,6 +18,7 @@ it. Rules 1 to 3 of [AGENTS.md](../AGENTS.md) draw the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
+| D-038 | 2026-12-30 | The test of federation between two instances is approved (R-004); it stays on the branch prototype/federation | Current |
 | D-037 | 2026-12-30 | In R-004, eight use cases of open content (find, bring, update, verify, derive, survive a closing, withdraw, refuse) are the priority of federation; private campaigns shared between instances stay an open problem beside R-015 | Current (assumed, not contested) |
 | D-036 | 2026-12-30 | Fair use, and its equivalent in the law of each country, is considered where it applies to questions of several licences; R-006 takes it to the lawyer | Current |
 | D-035 | 2026-12-30 | The example stories the project writes are under CC BY 4.0; the code stays under AGPL-3.0-or-later (D-004), and each author chooses the licence of their own content | Current |

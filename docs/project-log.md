@@ -902,6 +902,18 @@ lessons of Trapdoor, inside the limit of D-011.
 What followed. The [comparison](research/federation.md) of the standards is
 made against them. The maker confirms or changes the list.
 
+### D-038: the test of federation (2026-12-30)
+
+Decision. The test between two instances is approved, and stays on the branch
+`prototype/federation`.
+
+Why. The MVP will fix the format of a published version, and changing it later
+costs more than a small test now.
+
+What followed. The [eleven steps](specs/federation-test.md) passed. The test
+corrected three points of the proposal, and one matters to the MVP: a version
+published before its author has a key stays unsigned.
+
 ## What changed direction, and what it cost
 
 2026-12-22: the interviews went from talks to a written form (D-028). The

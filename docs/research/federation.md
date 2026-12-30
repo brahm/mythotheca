@@ -4,7 +4,9 @@ Front R-004 of the [Discovery](../roadmap.md), written on 2026-12-30. No
 standard read here covers the whole library. The closest fit is a catalogue
 that each instance publishes and others read, in the form of OPDS 2.0, with
 versions that carry their own digest and signature. ActivityPub fits a
-second step, for following authors and talking about their work.
+second step, for following authors and talking about their work. A
+[test between two instances](#the-test-between-two-instances) passed on the
+same day, and corrected three points of the first draft.
 
 This is a recommendation for phase P2, and chooses no technology (D-025).
 Federation comes after the MVP and starts with metadata and open content
@@ -179,8 +181,8 @@ to follow and discuss more than to exchange content, B comes first.
 
 ## The proposal
 
-Everything in this section is an idea of this project, to be tested before
-anyone relies on it.
+Everything in this section is an idea of this project. A small test on one
+machine supports it, and no real use does yet.
 
 ### The address of a content
 
@@ -191,9 +193,12 @@ address stay apart:
   the same on every instance.
 - The address is an ordinary HTTPS address where one instance serves that
   version.
-- A reference carries the identity and one or more addresses, as hints.
-  Any copy with the right digest will do. If every address fails, the label
-  remains (AC-12).
+- A reference carries the identity alone. The instance looks for it in the
+  catalogues it knows, and any copy with the right digest will do. If none has
+  it, the label remains (AC-12).
+
+The address stays out of the signed text, because it would die with the
+instance and nobody could correct it. Beside the text it can still be a hint.
 
 A new scheme, such as the one of FEP-ef61, would need special software to
 open a link. An HTTPS address opens in any browser.
@@ -201,21 +206,27 @@ open a link. An HTTPS address opens in any browser.
 ### The published version
 
 A version travels as a package: its files, and a manifest that lists each
-file with its digest. The manifest also holds the identity, the author, the
-licence and credits of each part, and the version it derives from. The
-author's key signs the exact bytes of the manifest.
+file with its digest. The manifest also holds the identity, the title, and the
+name and key of the author. The licences, the credits and the origin stay in
+the content, in one place only. The author's key signs the exact bytes of the
+manifest, and the digest of the version is the digest of those bytes. So a
+reference to a version also fixes who made it.
 
 Signing bytes avoids a step that signed JSON needs. The usual method first
 rewrites the document in one canonical form [S30], and two programs that
 differ in that step disagree on the signature. The cost is that the manifest
 must be kept exactly as it came.
 
+A digest inside a reference has a consequence: the target must be published
+first. Two contents cannot each name the exact version of the other.
+
 ### The catalogue
 
 Each instance publishes one catalogue, with only what its authors chose to
 publish under an open licence. A content with no licence does not enter.
 Another instance reads the catalogue when a person adds its address, and
-asks again from time to time.
+asks again from time to time. The catalogue is not signed. It helps to find
+a package, and only the package is believed.
 
 A catalogue can also list the instances it knows. A person sees that list
 and decides whom to add. Nothing is added alone, and no list is the official
@@ -263,6 +274,10 @@ None of these stops the exchange of open content.
   address. Lists that instances share help, and nobody has a view of the
   whole. A search over every instance needs an index that someone runs. It
   can exist, as one among several, and the Core cannot depend on it.
+- The first meeting. An instance that never saw a content keeps the first key
+  that signs it, even if it is of a thief. The true author then appears as the
+  conflict, as a run of the code showed. A reference with a digest avoids it. A
+  person who found the content in a catalogue has only the address to trust.
 - The lost key. Without it an author cannot prove that they are the same.
   A second key kept apart helps those who planned. A central directory would
   solve it and break boundary 5.
@@ -303,42 +318,46 @@ an identity and rights, so this serves either.
 3. Keep the identity apart from the address in every reference.
 4. Treat every imported file as hostile (AC-17).
 
-Keys, the catalogue and the reading of other instances can wait for the
-federation phase. A version from before the keys can be signed later, since
-the manifest does not change.
+The catalogue and the reading of other instances can wait for the federation
+phase. Keys can wait too, at a price: the key is part of the manifest, so a
+version from before the keys stays unsigned for ever. The next version is the
+first one with proof of its author. P2 weighs that against creating a key for
+each author from the start.
 
 ## The test between two instances
 
-Proposed, and not built: an experiment starts only with the yes of the maker,
-and stays out of `main` (D-007).
+The maker approved it on 2026-12-30, and it ran on the same day. It is on the
+branch `prototype/federation` and never enters `main` (D-007). Its
+[eleven steps](../specs/federation-test.md) all pass.
 
-It asks one question: does a content cross two instances that share nothing,
-and keep its author, its version and its rights? It reuses the chapter and
-the wolf of the [experiment of R-003](../specs/content-model.md#the-experiment).
-Two processes run on one machine, each with its own folder, address and keys.
-There is no interface, no account and no database.
+Each instance is a folder of plain files behind a simple web server, with its
+own process and address. The chapter and the wolf of R-003 crossed from one to
+the other, opened with the first one turned off, and kept author, version and
+rights. After the first instance was deleted, its author went on from a third
+one with the exported key.
 
-| Step | What must happen | Use case |
-| --- | --- | --- |
-| T-1 | B adds the address of A, and lists what A publishes | U1 |
-| T-2 | B brings the chapter. A is turned off, and the chapter still opens in B | U2 |
-| T-3 | A publishes version 2. B sees it, and the campaign in B stays on version 1 | U3 |
-| T-4 | One byte of the package changes on the way, and B refuses it | U4 |
-| T-5 | A third instance signs version 3 with another key, and B shows a conflict | U4 |
-| T-6 | B publishes a conversion of the chapter, and A follows its link to the exact version | U5 |
-| T-7 | A closes. Its author opens instance C with the same key, and B accepts version 3 from there | U6 |
-| T-8 | The author withdraws version 1. B stops offering it, and the campaign keeps it | U7 |
-| T-9 | B refuses one author of A, and still receives the others | U8 |
-| T-10 | B refuses an internal address, a path that leaves the folder, a package too large and a content with no licence. Nothing half stored remains | Security |
-| T-11 | A program that knows only OPDS 2.0 reads the catalogue of A | Option A |
+Two readers of OPDS made by others listed the catalogue: `pyopds2` 0.1.0, and
+`r2-opds-js` 1.0.46 of the Readium project. The second one warns that there is
+no cover image, and does not know the short name `download`. The older full
+name of the link works in both. Neither can open the adventure itself.
 
-It succeeds when the eleven steps pass. If T-11 fails, OPDS brings nothing
-and the format is reconsidered. If T-5 or T-7 fails, the idea of keys goes
-back to paper.
+Then 16 rules were removed from the code, one at a time, and the script noticed
+each time.
 
-The estimate is under one hour of work of the agent, and one review by the
-maker. It does not show how the network behaves with many instances, how fast
-it is, or whether people understand a conflict of keys. Those need a product.
+The test corrected the first draft:
+
+| What the draft said | What the test showed |
+| --- | --- |
+| A reference carries addresses as hints | They would be signed and could not be corrected after a closing. The identity and the known catalogues were enough |
+| The manifest repeats the licences and the origin | Two copies can disagree, so they stay in the content only |
+| A version from before the keys can be signed later | The key is in the manifest, so signing changes the digest |
+
+What it does not show:
+
+- HTTPS and names of real domains. Everything ran on one machine, over HTTP.
+- A change of key signed by the old one, which was not built.
+- Many instances, large catalogues and speed.
+- Whether people understand a conflict of keys.
 
 ## Sources
 
@@ -404,7 +423,7 @@ recorded. "No date" means that the digest showed none.
   page follows boundary 5 and keeps the search of the whole network open.
 - Limit: a digest can miss a detail. The absence of a field in OPDS was asked
   twice, on two forms of the page, with the same answer [S18] [S19].
-- Limit: nothing here was tried. The fit of each standard is a reading of its
-  text, and the test exists to correct it.
+- Limit: only the recommended option was tried. The fit of the other standards
+  is a reading of their text.
 - This page gives no legal advice. For R-006: which licences count as open for
   the catalogue, and whether an instance must delete what an author withdrew.
